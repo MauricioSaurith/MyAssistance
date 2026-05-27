@@ -1,0 +1,1781 @@
+{
+  "config": {
+    "location": "Cartagena, Colombia",
+    "checkin": "2025-08-10",
+    "checkout": "2025-08-15",
+    "adults": 2,
+    "delayMs": 2000
+  },
+  "summary": {
+    "pagesAttempted": 15,
+    "pagesSuccessful": 15,
+    "totalListings": 269,
+    "uniqueListings": 236,
+    "duplicates": 33,
+    "blocked": false,
+    "totalTimeSeconds": 42.2,
+    "availableCursors": 15,
+    "projectedTotal": 269
+  },
+  "pageLog": [
+    {
+      "page": 1,
+      "listings": 18,
+      "elapsedMs": 1014,
+      "htmlSizeKB": 806,
+      "blocked": false
+    },
+    {
+      "page": 2,
+      "listings": 18,
+      "elapsedMs": 1190,
+      "htmlSizeKB": 825,
+      "blocked": false
+    },
+    {
+      "page": 3,
+      "listings": 18,
+      "elapsedMs": 817,
+      "htmlSizeKB": 814,
+      "blocked": false
+    },
+    {
+      "page": 4,
+      "listings": 18,
+      "elapsedMs": 831,
+      "htmlSizeKB": 810,
+      "blocked": false
+    },
+    {
+      "page": 5,
+      "listings": 18,
+      "elapsedMs": 805,
+      "htmlSizeKB": 817,
+      "blocked": false
+    },
+    {
+      "page": 6,
+      "listings": 17,
+      "elapsedMs": 912,
+      "htmlSizeKB": 791,
+      "blocked": false
+    },
+    {
+      "page": 7,
+      "listings": 18,
+      "elapsedMs": 872,
+      "htmlSizeKB": 815,
+      "blocked": false
+    },
+    {
+      "page": 8,
+      "listings": 18,
+      "elapsedMs": 819,
+      "htmlSizeKB": 810,
+      "blocked": false
+    },
+    {
+      "page": 9,
+      "listings": 18,
+      "elapsedMs": 964,
+      "htmlSizeKB": 818,
+      "blocked": false
+    },
+    {
+      "page": 10,
+      "listings": 18,
+      "elapsedMs": 812,
+      "htmlSizeKB": 813,
+      "blocked": false
+    },
+    {
+      "page": 11,
+      "listings": 18,
+      "elapsedMs": 862,
+      "htmlSizeKB": 810,
+      "blocked": false
+    },
+    {
+      "page": 12,
+      "listings": 18,
+      "elapsedMs": 1196,
+      "htmlSizeKB": 813,
+      "blocked": false
+    },
+    {
+      "page": 13,
+      "listings": 18,
+      "elapsedMs": 1051,
+      "htmlSizeKB": 809,
+      "blocked": false
+    },
+    {
+      "page": 14,
+      "listings": 18,
+      "elapsedMs": 941,
+      "htmlSizeKB": 815,
+      "blocked": false
+    },
+    {
+      "page": 15,
+      "listings": 18,
+      "elapsedMs": 1031,
+      "htmlSizeKB": 809,
+      "blocked": false
+    }
+  ],
+  "listings": [
+    {
+      "id": "1668452989977017666",
+      "name": "Dúplex Lujo/ Bocagrande Vista al mar Piscina & Gym",
+      "price": "$1,832,914 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1668452989977017666"
+    },
+    {
+      "id": "1663218848814000661",
+      "name": "Apartment • Rincon Del Mar • Casa Violeta",
+      "price": "$1,707,866 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1663218848814000661"
+    },
+    {
+      "id": "999405527839044010",
+      "name": "Beautiful Premium Double Room with Ocean View",
+      "price": "$2,609,026 COP for 5 nights",
+      "rating": "4.95 out of 5 average rating,  19 reviews",
+      "url": "https://www.airbnb.com/rooms/999405527839044010"
+    },
+    {
+      "id": "1642921554805151960",
+      "name": "Between mangroves and sea: Tolú’s hidden refuge",
+      "price": "$3,046,943 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  10 reviews",
+      "url": "https://www.airbnb.com/rooms/1642921554805151960"
+    },
+    {
+      "id": "605759029347783620",
+      "name": "Kristal Lagoon Luxury Top Floor Apartment",
+      "price": "$2,803,316 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  8 reviews",
+      "url": "https://www.airbnb.com/rooms/605759029347783620"
+    },
+    {
+      "id": "1662660228273260183",
+      "name": "Rooftop Views and Pools 2 Rooms + Free Parking",
+      "price": "$1,401,086 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1662660228273260183"
+    },
+    {
+      "id": "1338384169943189625",
+      "name": "Your perfect getaway and retreat facing the lagoon",
+      "price": "$2,054,119 COP for 5 nights, originally $2,504,119 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1338384169943189625"
+    },
+    {
+      "id": "1668310531019953675",
+      "name": "2 Mares Eco Villa | Fuerte Island",
+      "price": "$7,007,284 COP for 5 nights, originally $8,542,384 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1668310531019953675"
+    },
+    {
+      "id": "1315478617367589920",
+      "name": "Spacious House For Groups+Pool+AC+WiFi @Coveñas",
+      "price": "$4,837,600 COP for 5 nights, originally $12,094,000 COP",
+      "rating": "5.0 out of 5 average rating,  10 reviews",
+      "url": "https://www.airbnb.com/rooms/1315478617367589920"
+    },
+    {
+      "id": "1614828914969002259",
+      "name": "Viewpoint to the Tolú Sea – 2 Bedrooms",
+      "price": "$2,693,178 COP for 5 nights",
+      "rating": "",
+      "url": "https://www.airbnb.com/rooms/1614828914969002259"
+    },
+    {
+      "id": "1669743099124857344",
+      "name": "Standard Double Room – Stanza Del Mar",
+      "price": "$1,618,920 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1669743099124857344"
+    },
+    {
+      "id": "726877457976016539",
+      "name": "Pamaduih – Exclusive Island Cabin – Above the Sea",
+      "price": "$2,561,304 COP for 5 nights, originally $2,842,782 COP",
+      "rating": "4.95 out of 5 average rating,  93 reviews",
+      "url": "https://www.airbnb.com/rooms/726877457976016539"
+    },
+    {
+      "id": "1485003120014835345",
+      "name": "Sunsets at Morros Kai 509 with Heater",
+      "price": "$1,814,472 COP for 5 nights, originally $2,616,247 COP",
+      "rating": "4.89 out of 5 average rating,  18 reviews",
+      "url": "https://www.airbnb.com/rooms/1485003120014835345"
+    },
+    {
+      "id": "13656032",
+      "name": "Beach house with private dock, near Rincon del Mar",
+      "price": "$2,846,407 COP for 5 nights, originally $4,402,549 COP",
+      "rating": "4.93 out of 5 average rating,  142 reviews",
+      "url": "https://www.airbnb.com/rooms/13656032"
+    },
+    {
+      "id": "1667673770713225766",
+      "name": "El Laguito | Balcony and Beach | Compact and Modern",
+      "price": "$1,180,000 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  5 reviews",
+      "url": "https://www.airbnb.com/rooms/1667673770713225766"
+    },
+    {
+      "id": "1651133424020877175",
+      "name": "SeaSudio",
+      "price": "$975,707 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  6 reviews",
+      "url": "https://www.airbnb.com/rooms/1651133424020877175"
+    },
+    {
+      "id": "1592149953322275458",
+      "name": "Beautiful Suite near Gestsemaní/Historic Center",
+      "price": "$888,559 COP for 5 nights, originally $1,269,370 COP",
+      "rating": "5.0 out of 5 average rating,  3 reviews",
+      "url": "https://www.airbnb.com/rooms/1592149953322275458"
+    },
+    {
+      "id": "1677085208224429359",
+      "name": "Beautiful Apartamento Cartagena: A/C, Central, 2BR",
+      "price": "$1,058,325 COP for 5 nights, originally $1,253,214 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1677085208224429359"
+    },
+    {
+      "id": "1484719527115371680",
+      "name": "MarRooms #16",
+      "price": "$771,400 COP for 5 nights",
+      "rating": "4.9 out of 5 average rating,  10 reviews",
+      "url": "https://www.airbnb.com/rooms/1484719527115371680"
+    },
+    {
+      "id": "1578590098892743772",
+      "name": "w* | Beautiful Loft in the Heart of Bocagrande",
+      "price": "$985,557 COP for 5 nights, originally $1,263,440 COP",
+      "rating": "5.0 out of 5 average rating,  8 reviews",
+      "url": "https://www.airbnb.com/rooms/1578590098892743772"
+    },
+    {
+      "id": "553400142799120148",
+      "name": "CAREX in Casa Helda (Casa Colonial)",
+      "price": "$1,483,531 COP for 5 nights",
+      "rating": "4.96 out of 5 average rating,  367 reviews",
+      "url": "https://www.airbnb.com/rooms/553400142799120148"
+    },
+    {
+      "id": "1663369444157545613",
+      "name": "Rooftop Pool in the Sky, Spectacular Oceanview",
+      "price": "$1,718,500 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1663369444157545613"
+    },
+    {
+      "id": "1668178599918359898",
+      "name": "Beautiful beachfront apartment, El Laguito",
+      "price": "$844,471 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1668178599918359898"
+    },
+    {
+      "id": "1541001516947969736",
+      "name": "Habitación + baño | Manga | Cama king o twin",
+      "price": "$751,750 COP for 5 nights, originally $839,250 COP",
+      "rating": "5.0 out of 5 average rating,  6 reviews",
+      "url": "https://www.airbnb.com/rooms/1541001516947969736"
+    },
+    {
+      "id": "1657486280694679556",
+      "name": "Deluxe 1-Bedroom Apartment with Pool, Lake View",
+      "price": "$1,346,589 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1657486280694679556"
+    },
+    {
+      "id": "30010778",
+      "name": "Cozy space by the sea. El Laguito",
+      "price": "$1,002,809 COP for 5 nights",
+      "rating": "4.83 out of 5 average rating,  115 reviews",
+      "url": "https://www.airbnb.com/rooms/30010778"
+    },
+    {
+      "id": "1441575893756071488",
+      "name": "Luxury+Apartment+BayView+Jacuzzi+Guestfriendly",
+      "price": "$3,220,348 COP for 5 nights, originally $3,717,621 COP",
+      "rating": "4.95 out of 5 average rating,  40 reviews",
+      "url": "https://www.airbnb.com/rooms/1441575893756071488"
+    },
+    {
+      "id": "1429121715537657954",
+      "name": "Stylish Studio  with Stunning Ocean View Balcony",
+      "price": "$1,238,178 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  49 reviews",
+      "url": "https://www.airbnb.com/rooms/1429121715537657954"
+    },
+    {
+      "id": "1637226966812250023",
+      "name": "· Practical apartment with a great location",
+      "price": "$609,389 COP for 5 nights, originally $907,358 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1637226966812250023"
+    },
+    {
+      "id": "1072928373127724620",
+      "name": "Oceanfront House with terrace and viewpoint - Hab for2",
+      "price": "$683,147 COP for 5 nights, originally $829,869 COP",
+      "rating": "4.78 out of 5 average rating,  110 reviews",
+      "url": "https://www.airbnb.com/rooms/1072928373127724620"
+    },
+    {
+      "id": "1666678920912557761",
+      "name": "Laguito | Beach just steps away | Modern and compact",
+      "price": "$1,285,000 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1666678920912557761"
+    },
+    {
+      "id": "1578643705898715340",
+      "name": "w* | Unfailing Loft in the Heart of Bocagrande",
+      "price": "$1,044,839 COP for 5 nights, originally $1,285,670 COP",
+      "rating": "5.0 out of 5 average rating,  10 reviews",
+      "url": "https://www.airbnb.com/rooms/1578643705898715340"
+    },
+    {
+      "id": "1614012480475743258",
+      "name": "Suite near Gestsemaní/Historic Center/Bay",
+      "price": "$669,335 COP for 5 nights, originally $791,721 COP",
+      "rating": "5.0 out of 5 average rating,  18 reviews",
+      "url": "https://www.airbnb.com/rooms/1614012480475743258"
+    },
+    {
+      "id": "1484514036723183081",
+      "name": "MarRooms #(9)",
+      "price": "$870,000 COP for 5 nights, originally $1,057,807 COP",
+      "rating": "4.94 out of 5 average rating,  18 reviews",
+      "url": "https://www.airbnb.com/rooms/1484514036723183081"
+    },
+    {
+      "id": "1666908183314379069",
+      "name": "Lovely apt with Pool and Views",
+      "price": "$1,087,856 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1666908183314379069"
+    },
+    {
+      "id": "1435520471547543663",
+      "name": "Corner 1",
+      "price": "$2,148,959 COP for 5 nights",
+      "rating": "4.96 out of 5 average rating,  77 reviews",
+      "url": "https://www.airbnb.com/rooms/1435520471547543663"
+    },
+    {
+      "id": "41997915",
+      "name": "**ROOM** with fabulous ocean view",
+      "price": "$798,824 COP for 5 nights, originally $949,033 COP",
+      "rating": "4.97 out of 5 average rating,  277 reviews",
+      "url": "https://www.airbnb.com/rooms/41997915"
+    },
+    {
+      "id": "1436366381456590475",
+      "name": "Hotel Wala beach club in Cartagena, facing the sea.",
+      "price": "$2,728,500 COP for 5 nights, originally $3,210,000 COP",
+      "rating": "",
+      "url": "https://www.airbnb.com/rooms/1436366381456590475"
+    },
+    {
+      "id": "30081076",
+      "name": "Independent studio apartment near the beach.",
+      "price": "$819,420 COP for 5 nights",
+      "rating": "4.89 out of 5 average rating,  149 reviews",
+      "url": "https://www.airbnb.com/rooms/30081076"
+    },
+    {
+      "id": "1656413765718403474",
+      "name": "Apartment 15 meters from the beach",
+      "price": "$1,369,413 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1656413765718403474"
+    },
+    {
+      "id": "1304413613906716043",
+      "name": "Luxury Suite/Loft Apt/CityCenter",
+      "price": "$2,398,983 COP for 5 nights, originally $2,720,381 COP",
+      "rating": "5.0 out of 5 average rating,  85 reviews",
+      "url": "https://www.airbnb.com/rooms/1304413613906716043"
+    },
+    {
+      "id": "1655356015279238128",
+      "name": "Luxury Beachside Retreat in Cartagena 2BR Balcony",
+      "price": "$1,574,668 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1655356015279238128"
+    },
+    {
+      "id": "1527823539057461627",
+      "name": "Executive style apt, beach access, fiber optic int",
+      "price": "$1,186,003 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  7 reviews",
+      "url": "https://www.airbnb.com/rooms/1527823539057461627"
+    },
+    {
+      "id": "1676210119850152582",
+      "name": "APARTMENT, near the beach, air conditioning, Wi-Fi, TV, washing machine\nEntire place",
+      "price": "$628,333 COP for 5 nights, originally $761,733 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1676210119850152582"
+    },
+    {
+      "id": "8485573",
+      "name": "Cozy studio by the sea!",
+      "price": "$737,575 COP for 5 nights",
+      "rating": "4.67 out of 5 average rating,  292 reviews",
+      "url": "https://www.airbnb.com/rooms/8485573"
+    },
+    {
+      "id": "25006988",
+      "name": "CORINCHE in Casa Helda. (Colonial House)",
+      "price": "$1,516,625 COP for 5 nights",
+      "rating": "4.97 out of 5 average rating,  379 reviews",
+      "url": "https://www.airbnb.com/rooms/25006988"
+    },
+    {
+      "id": "1657399994939712416",
+      "name": "Room for 4 people in Laguito, Cartagena",
+      "price": "$740,000 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1657399994939712416"
+    },
+    {
+      "id": "1651626856509005864",
+      "name": "Modern 1 Bedroom w/ Stunning Carribean Views",
+      "price": "$1,686,090 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1651626856509005864"
+    },
+    {
+      "id": "1570672509882614105",
+      "name": "Luxury Apartment in Bocagrande · Spectacular View",
+      "price": "$1,610,000 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  20 reviews",
+      "url": "https://www.airbnb.com/rooms/1570672509882614105"
+    },
+    {
+      "id": "1404624086028699700",
+      "name": "Wake up in Tolú — a movie-like setting.",
+      "price": "$2,689,356 COP for 5 nights, originally $3,102,825 COP",
+      "rating": "4.97 out of 5 average rating,  61 reviews",
+      "url": "https://www.airbnb.com/rooms/1404624086028699700"
+    },
+    {
+      "id": "1579105396819147066",
+      "name": "w* | Awesome Loft in the Heart of Bocagrande",
+      "price": "$1,137,466 COP for 5 nights",
+      "rating": "4.91 out of 5 average rating,  11 reviews",
+      "url": "https://www.airbnb.com/rooms/1579105396819147066"
+    },
+    {
+      "id": "1524266377775674853",
+      "name": "Rincón del Mar 2 • Quiet beach house.",
+      "price": "$1,822,910 COP for 5 nights, originally $2,278,637 COP",
+      "rating": "4.93 out of 5 average rating,  45 reviews",
+      "url": "https://www.airbnb.com/rooms/1524266377775674853"
+    },
+    {
+      "id": "1302201511911729042",
+      "name": "Luxury Suite/Loft Apt/Historic Center",
+      "price": "$2,262,384 COP for 5 nights",
+      "rating": "4.98 out of 5 average rating,  86 reviews",
+      "url": "https://www.airbnb.com/rooms/1302201511911729042"
+    },
+    {
+      "id": "25026568",
+      "name": "SANTO DOMINGO in Casa Helda (Colonial House)",
+      "price": "$1,597,648 COP for 5 nights",
+      "rating": "4.97 out of 5 average rating,  407 reviews",
+      "url": "https://www.airbnb.com/rooms/25026568"
+    },
+    {
+      "id": "1363091235184261676",
+      "name": "Mirador",
+      "price": "$981,413 COP for 5 nights",
+      "rating": "4.69 out of 5 average rating,  39 reviews",
+      "url": "https://www.airbnb.com/rooms/1363091235184261676"
+    },
+    {
+      "id": "1662500477412201748",
+      "name": "520 Near Airport + Ocean View + Sunset",
+      "price": "$1,390,000 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  4 reviews",
+      "url": "https://www.airbnb.com/rooms/1662500477412201748"
+    },
+    {
+      "id": "1607937549484165865",
+      "name": "Tropical Oceanview, Perfect for families Cartagena",
+      "price": "$1,442,600 COP for 5 nights, originally $1,579,068 COP",
+      "rating": "4.86 out of 5 average rating,  7 reviews",
+      "url": "https://www.airbnb.com/rooms/1607937549484165865"
+    },
+    {
+      "id": "915112987379271053",
+      "name": "Cozy Studio. Great location by the sea, 2023.",
+      "price": "$885,500 COP for 5 nights",
+      "rating": "4.83 out of 5 average rating,  104 reviews",
+      "url": "https://www.airbnb.com/rooms/915112987379271053"
+    },
+    {
+      "id": "1659457987235075301",
+      "name": "Luxury Bay View & Infinity Pool: Club Experience",
+      "price": "$3,423,520 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  4 reviews",
+      "url": "https://www.airbnb.com/rooms/1659457987235075301"
+    },
+    {
+      "id": "1548836563696182455",
+      "name": "Bedroom + bathroom | Manga | King or twin bed",
+      "price": "$856,088 COP for 5 nights, originally $1,050,338 COP",
+      "rating": "5.0 out of 5 average rating,  7 reviews",
+      "url": "https://www.airbnb.com/rooms/1548836563696182455"
+    },
+    {
+      "id": "1510132421195738997",
+      "name": "Cartagena Beach Resort 707",
+      "price": "$1,116,936 COP for 5 nights, originally $1,228,817 COP",
+      "rating": "4.97 out of 5 average rating,  38 reviews",
+      "url": "https://www.airbnb.com/rooms/1510132421195738997"
+    },
+    {
+      "id": "1587102478127483362",
+      "name": "Beautiful Suite #5 close to the Historic Center / Bahia",
+      "price": "$718,774 COP for 5 nights, originally $1,026,820 COP",
+      "rating": "5.0 out of 5 average rating,  3 reviews",
+      "url": "https://www.airbnb.com/rooms/1587102478127483362"
+    },
+    {
+      "id": "1328493182151846670",
+      "name": "Beachfront suite | private beach in Tolu",
+      "price": "$2,484,848 COP for 5 nights, originally $2,726,786 COP",
+      "rating": "5.0 out of 5 average rating,  6 reviews",
+      "url": "https://www.airbnb.com/rooms/1328493182151846670"
+    },
+    {
+      "id": "1111454906439373201",
+      "name": "Spectacular Cartagena apartment",
+      "price": "$1,586,622 COP for 5 nights, originally $1,741,104 COP",
+      "rating": "4.71 out of 5 average rating,  94 reviews",
+      "url": "https://www.airbnb.com/rooms/1111454906439373201"
+    },
+    {
+      "id": "18055882",
+      "name": "Exotic apartment in Cartagena de Indias",
+      "price": "$1,988,106 COP for 5 nights, originally $2,371,339 COP",
+      "rating": "5.0 out of 5 average rating,  49 reviews",
+      "url": "https://www.airbnb.com/rooms/18055882"
+    },
+    {
+      "id": "1484772700355425427",
+      "name": "MarRooms #20",
+      "price": "$823,600 COP for 5 nights",
+      "rating": "4.83 out of 5 average rating,  35 reviews",
+      "url": "https://www.airbnb.com/rooms/1484772700355425427"
+    },
+    {
+      "id": "1593571713237466015",
+      "name": "w* | Delightful Loft in the Heart of Bocagrande",
+      "price": "$1,152,287 COP for 5 nights, originally $1,391,266 COP",
+      "rating": "5.0 out of 5 average rating,  9 reviews",
+      "url": "https://www.airbnb.com/rooms/1593571713237466015"
+    },
+    {
+      "id": "1542226430734426168",
+      "name": "Spectacular studio apartment in Laguito, Cartagena",
+      "price": "$1,193,176 COP for 5 nights, originally $1,309,350 COP",
+      "rating": "4.57 out of 5 average rating,  28 reviews",
+      "url": "https://www.airbnb.com/rooms/1542226430734426168"
+    },
+    {
+      "id": "1601497272967040760",
+      "name": "SunStudio",
+      "price": "$918,648 COP for 5 nights",
+      "rating": "4.81 out of 5 average rating,  21 reviews",
+      "url": "https://www.airbnb.com/rooms/1601497272967040760"
+    },
+    {
+      "id": "1653031539240334539",
+      "name": "Vacation Apartment 504 Laguito",
+      "price": "$1,295,236 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  3 reviews",
+      "url": "https://www.airbnb.com/rooms/1653031539240334539"
+    },
+    {
+      "id": "1302432536295033084",
+      "name": "N.2 Private Suite Dinas's Home",
+      "price": "$901,530 COP for 5 nights, originally $1,004,552 COP",
+      "rating": "4.77 out of 5 average rating,  30 reviews",
+      "url": "https://www.airbnb.com/rooms/1302432536295033084"
+    },
+    {
+      "id": "16377512",
+      "name": "comfortable room close to everything",
+      "price": "$580,860 COP for 5 nights",
+      "rating": "4.89 out of 5 average rating,  169 reviews",
+      "url": "https://www.airbnb.com/rooms/16377512"
+    },
+    {
+      "id": "1651867963126335876",
+      "name": "Ocean-view suite · 5 minutes from the airport",
+      "price": "$1,141,177 COP for 5 nights, originally $1,291,177 COP",
+      "rating": "5.0 out of 5 average rating,  4 reviews",
+      "url": "https://www.airbnb.com/rooms/1651867963126335876"
+    },
+    {
+      "id": "1675743568364307990",
+      "name": "Luxury beachfront apartment in Bocagrande",
+      "price": "$2,363,854 COP for 5 nights, originally $2,927,030 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1675743568364307990"
+    },
+    {
+      "id": "1579076822207724031",
+      "name": "Apartamento con vista al mar cerca del aeropuerto",
+      "price": "$1,413,462 COP for 5 nights, originally $1,691,862 COP",
+      "rating": "5.0 out of 5 average rating,  7 reviews",
+      "url": "https://www.airbnb.com/rooms/1579076822207724031"
+    },
+    {
+      "id": "814509395911612212",
+      "name": "Cartagena de Indias apartment Torres del Lago",
+      "price": "$1,825,884 COP for 5 nights, originally $2,172,295 COP",
+      "rating": "4.96 out of 5 average rating,  219 reviews",
+      "url": "https://www.airbnb.com/rooms/814509395911612212"
+    },
+    {
+      "id": "1595105587204478030",
+      "name": "Private room in Castillogrande",
+      "price": "$630,000 COP for 5 nights, originally $763,066 COP",
+      "rating": "4.5 out of 5 average rating,  6 reviews",
+      "url": "https://www.airbnb.com/rooms/1595105587204478030"
+    },
+    {
+      "id": "1409720387997010137",
+      "name": "Apartment Baia Kristal - Blu Lagoon Suites",
+      "price": "$1,392,236 COP for 5 nights, originally $1,531,126 COP",
+      "rating": "4.98 out of 5 average rating,  113 reviews",
+      "url": "https://www.airbnb.com/rooms/1409720387997010137"
+    },
+    {
+      "id": "1437621021343163232",
+      "name": "Modern Apt Near Beach+A/C+ FAST Wifi+55 \"Smart Tv",
+      "price": "$1,625,644 COP for 5 nights, originally $1,848,304 COP",
+      "rating": "4.95 out of 5 average rating,  40 reviews",
+      "url": "https://www.airbnb.com/rooms/1437621021343163232"
+    },
+    {
+      "id": "1463211629494646019",
+      "name": "Cartagena Beach Apartment Design Loft",
+      "price": "$1,260,000 COP for 5 nights, originally $1,400,000 COP",
+      "rating": "4.71 out of 5 average rating,  28 reviews",
+      "url": "https://www.airbnb.com/rooms/1463211629494646019"
+    },
+    {
+      "id": "1619163495606863780",
+      "name": "Wow! Cienaga Apartment, 5 Minutes from the Airport",
+      "price": "$1,815,500 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  22 reviews",
+      "url": "https://www.airbnb.com/rooms/1619163495606863780"
+    },
+    {
+      "id": "1548949232383948705",
+      "name": "Family Suite with Bathroom | Manga | Boutique Home",
+      "price": "$946,733 COP for 5 nights, originally $1,265,791 COP",
+      "rating": "",
+      "url": "https://www.airbnb.com/rooms/1548949232383948705"
+    },
+    {
+      "id": "1544629268244434598",
+      "name": "Habitación + baño | Manga | Cama king o twin",
+      "price": "$955,887 COP for 5 nights, originally $1,384,552 COP",
+      "rating": "5.0 out of 5 average rating,  4 reviews",
+      "url": "https://www.airbnb.com/rooms/1544629268244434598"
+    },
+    {
+      "id": "1608004078002448836",
+      "name": "Main Tourist Spot - Rooftop Pool - City Ocean View",
+      "price": "$1,995,000 COP for 5 nights",
+      "rating": "4.9 out of 5 average rating,  10 reviews",
+      "url": "https://www.airbnb.com/rooms/1608004078002448836"
+    },
+    {
+      "id": "1578632174815675739",
+      "name": "w* | Luxe Urban Loft in the Heart of Bocagrande",
+      "price": "$1,063,364 COP for 5 nights, originally $1,359,772 COP",
+      "rating": "4.8 out of 5 average rating,  15 reviews",
+      "url": "https://www.airbnb.com/rooms/1578632174815675739"
+    },
+    {
+      "id": "1484114821640580043",
+      "name": "MarRooms #(4)",
+      "price": "$841,000 COP for 5 nights, originally $1,029,185 COP",
+      "rating": "4.76 out of 5 average rating,  38 reviews",
+      "url": "https://www.airbnb.com/rooms/1484114821640580043"
+    },
+    {
+      "id": "1257404307445174485",
+      "name": "Room with Private Bath • A/C • NewPueblito",
+      "price": "$958,589 COP for 5 nights",
+      "rating": "4.76 out of 5 average rating,  37 reviews",
+      "url": "https://www.airbnb.com/rooms/1257404307445174485"
+    },
+    {
+      "id": "17859518",
+      "name": "Charming • Lovely view • Beach • Pool 1304",
+      "price": "$1,383,120 COP for 5 nights, originally $1,627,200 COP",
+      "rating": "4.89 out of 5 average rating,  306 reviews",
+      "url": "https://www.airbnb.com/rooms/17859518"
+    },
+    {
+      "id": "1619843654047914511",
+      "name": "Oasis with kitchen next to the historic center",
+      "price": "$970,001 COP for 5 nights",
+      "rating": "4.88 out of 5 average rating,  16 reviews",
+      "url": "https://www.airbnb.com/rooms/1619843654047914511"
+    },
+    {
+      "id": "1637259409477034881",
+      "name": "· Loft with air conditioning and natural light, without a kitchen",
+      "price": "$609,389 COP for 5 nights, originally $685,330 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1637259409477034881"
+    },
+    {
+      "id": "1404703323763491787",
+      "name": "Laguito Apartment next to the beach with a view of the lake",
+      "price": "$1,427,411 COP for 5 nights, originally $1,870,755 COP",
+      "rating": "5.0 out of 5 average rating,  5 reviews",
+      "url": "https://www.airbnb.com/rooms/1404703323763491787"
+    },
+    {
+      "id": "26109793",
+      "name": "Caribe Studio By Rosana/Private Studio in Manga",
+      "price": "$646,911 COP for 5 nights",
+      "rating": "4.91 out of 5 average rating,  254 reviews",
+      "url": "https://www.airbnb.com/rooms/26109793"
+    },
+    {
+      "id": "1382459783562419089",
+      "name": "Modern Loft with Sea View in Cartagena Ángel del Mar",
+      "price": "$1,226,479 COP for 5 nights, originally $1,339,232 COP",
+      "rating": "5.0 out of 5 average rating,  43 reviews",
+      "url": "https://www.airbnb.com/rooms/1382459783562419089"
+    },
+    {
+      "id": "1584091538522148476",
+      "name": "Best Panoramic View Studio by the Hilton",
+      "price": "$2,054,119 COP for 5 nights",
+      "rating": "4.82 out of 5 average rating,  11 reviews",
+      "url": "https://www.airbnb.com/rooms/1584091538522148476"
+    },
+    {
+      "id": "1654568975951837035",
+      "name": "Sunset Terrace & Bay View | Modern Apart in Manga",
+      "price": "$1,194,908 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1654568975951837035"
+    },
+    {
+      "id": "1445349789361854826",
+      "name": "Casa Morena • Playa Hollywood • Guest Friendly 2BR",
+      "price": "$2,255,999 COP for 5 nights",
+      "rating": "4.97 out of 5 average rating,  39 reviews",
+      "url": "https://www.airbnb.com/rooms/1445349789361854826"
+    },
+    {
+      "id": "1232050740747518603",
+      "name": "Hidden Gem Near Getsemani-Fucsia",
+      "price": "$570,589 COP for 5 nights",
+      "rating": "4.75 out of 5 average rating,  100 reviews",
+      "url": "https://www.airbnb.com/rooms/1232050740747518603"
+    },
+    {
+      "id": "1207528149476720765",
+      "name": "Sleeping by the Ocean- floor 28 -visitors allowed",
+      "price": "$1,968,531 COP for 5 nights, originally $2,155,454 COP",
+      "rating": "4.9 out of 5 average rating,  82 reviews",
+      "url": "https://www.airbnb.com/rooms/1207528149476720765"
+    },
+    {
+      "id": "1463783285516810977",
+      "name": "Amazing Beachfront 1 Bedroom Apt in Bocagrande",
+      "price": "$2,002,766 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  28 reviews",
+      "url": "https://www.airbnb.com/rooms/1463783285516810977"
+    },
+    {
+      "id": "1593584970621356041",
+      "name": "w* | Gleaming Loft w/ Balcony in Bocagrande",
+      "price": "$1,044,839 COP for 5 nights, originally $1,570,963 COP",
+      "rating": "4.67 out of 5 average rating,  6 reviews",
+      "url": "https://www.airbnb.com/rooms/1593584970621356041"
+    },
+    {
+      "id": "833112441153445107",
+      "name": "MarMulata House (8)",
+      "price": "$1,013,780 COP for 5 nights",
+      "rating": "4.73 out of 5 average rating,  219 reviews",
+      "url": "https://www.airbnb.com/rooms/833112441153445107"
+    },
+    {
+      "id": "1536392779506723962",
+      "name": "Luxury in Bocagrande -Beautiful Views-Rooftop Pool",
+      "price": "$1,686,377 COP for 5 nights",
+      "rating": "4.92 out of 5 average rating,  13 reviews",
+      "url": "https://www.airbnb.com/rooms/1536392779506723962"
+    },
+    {
+      "id": "1536582103733701089",
+      "name": "Luxurious Oceanview High-rise Bocagrande +Visitors",
+      "price": "$2,924,552 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  13 reviews",
+      "url": "https://www.airbnb.com/rooms/1536582103733701089"
+    },
+    {
+      "id": "1544553425611063843",
+      "name": "HOTEL CASA OBED - oceanfront, room #205",
+      "price": "$1,116,043 COP for 5 nights",
+      "rating": "4.91 out of 5 average rating,  32 reviews",
+      "url": "https://www.airbnb.com/rooms/1544553425611063843"
+    },
+    {
+      "id": "1630680006234854524",
+      "name": "Apartment in Cartagena, within the Walled City",
+      "price": "$1,158,000 COP for 5 nights, originally $1,280,000 COP",
+      "rating": "5.0 out of 5 average rating,  5 reviews",
+      "url": "https://www.airbnb.com/rooms/1630680006234854524"
+    },
+    {
+      "id": "1633562120703431867",
+      "name": "1Habit+ Vista a la Laguna | pádel + Tranquilidad",
+      "price": "$1,152,589 COP for 5 nights, originally $1,252,589 COP",
+      "rating": "4.87 out of 5 average rating,  15 reviews",
+      "url": "https://www.airbnb.com/rooms/1633562120703431867"
+    },
+    {
+      "id": "1620671275142995152",
+      "name": "Impeccable Room in Getsemaní | AC and Bathroom",
+      "price": "$1,095,530 COP for 5 nights, originally $1,335,530 COP",
+      "rating": "",
+      "url": "https://www.airbnb.com/rooms/1620671275142995152"
+    },
+    {
+      "id": "1289448357929193251",
+      "name": "Room 102 Private Historic Center",
+      "price": "$904,383 COP for 5 nights",
+      "rating": "4.85 out of 5 average rating,  59 reviews",
+      "url": "https://www.airbnb.com/rooms/1289448357929193251"
+    },
+    {
+      "id": "890750079011887303",
+      "name": "Apartment in the lagoon, with an ocean view",
+      "price": "$1,181,957 COP for 5 nights",
+      "rating": "4.75 out of 5 average rating,  150 reviews",
+      "url": "https://www.airbnb.com/rooms/890750079011887303"
+    },
+    {
+      "id": "1674139106852259176",
+      "name": "Loft | Best View in Town, Walled City & Getsemaní",
+      "price": "$1,478,966 COP for 5 nights, originally $1,622,966 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1674139106852259176"
+    },
+    {
+      "id": "1541394815619200216",
+      "name": "Modern Suite + Padel Tennis | Relaxation & Comfort for Two",
+      "price": "$1,181,507 COP for 5 nights, originally $1,288,767 COP",
+      "rating": "4.94 out of 5 average rating,  34 reviews",
+      "url": "https://www.airbnb.com/rooms/1541394815619200216"
+    },
+    {
+      "id": "1660493420068343821",
+      "name": "Charming spot by the lake, cozy studio apartment",
+      "price": "$1,067,001 COP for 5 nights, originally $1,162,001 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1660493420068343821"
+    },
+    {
+      "id": "17886349",
+      "name": "Charming • Lovely view • Beach • Pool 1105",
+      "price": "$1,440,750 COP for 5 nights, originally $1,695,000 COP",
+      "rating": "4.9 out of 5 average rating,  115 reviews",
+      "url": "https://www.airbnb.com/rooms/17886349"
+    },
+    {
+      "id": "1627798878603558475",
+      "name": "Apt in Laguito Near Beach/Pool/Balcony/FastWiFi/AC",
+      "price": "$1,521,189 COP for 5 nights, originally $2,058,189 COP",
+      "rating": "5.0 out of 5 average rating,  8 reviews",
+      "url": "https://www.airbnb.com/rooms/1627798878603558475"
+    },
+    {
+      "id": "1157226086937298891",
+      "name": "Luxury room in a beautiful oceanfront house",
+      "price": "$1,013,366 COP for 5 nights",
+      "rating": "4.95 out of 5 average rating,  55 reviews",
+      "url": "https://www.airbnb.com/rooms/1157226086937298891"
+    },
+    {
+      "id": "1522441039254246380",
+      "name": "Luxury 3 Bedrm by Ocean-4min walk Playa Hollywood",
+      "price": "$3,545,781 COP for 5 nights, originally $4,405,365 COP",
+      "rating": "4.96 out of 5 average rating,  26 reviews",
+      "url": "https://www.airbnb.com/rooms/1522441039254246380"
+    },
+    {
+      "id": "847233026281827341",
+      "name": "Best Ocean View Cartagena, 31st Floor, Hilton Zone",
+      "price": "$2,082,637 COP for 5 nights",
+      "rating": "4.88 out of 5 average rating,  105 reviews",
+      "url": "https://www.airbnb.com/rooms/847233026281827341"
+    },
+    {
+      "id": "1250088809773542382",
+      "name": "Spectacular Duplex in Bocagrande with Ocean View",
+      "price": "$1,945,702 COP for 5 nights",
+      "rating": "4.98 out of 5 average rating,  125 reviews",
+      "url": "https://www.airbnb.com/rooms/1250088809773542382"
+    },
+    {
+      "id": "36611313",
+      "name": "2704 Morros City - Spectacular beachfront apt",
+      "price": "$1,774,744 COP for 5 nights, originally $2,130,433 COP",
+      "rating": "4.83 out of 5 average rating,  279 reviews",
+      "url": "https://www.airbnb.com/rooms/36611313"
+    },
+    {
+      "id": "42275336",
+      "name": "Superior Suite with Balcony and Exterior View",
+      "price": "$850,177 COP for 5 nights",
+      "rating": "4.57 out of 5 average rating,  310 reviews",
+      "url": "https://www.airbnb.com/rooms/42275336"
+    },
+    {
+      "id": "1593737075244801247",
+      "name": "w* | Flawless Loft in the Heart of Bocagrande",
+      "price": "$1,081,890 COP for 5 nights, originally $1,326,426 COP",
+      "rating": "4.89 out of 5 average rating,  9 reviews",
+      "url": "https://www.airbnb.com/rooms/1593737075244801247"
+    },
+    {
+      "id": "1659148095689448757",
+      "name": "Beautiful Seafront Loft w/ Balcony",
+      "price": "$1,272,888 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1659148095689448757"
+    },
+    {
+      "id": "1587234164290827698",
+      "name": "Sunset and ocean view. 5pax/2Br Palmetto/ Laguito.",
+      "price": "$3,142,200 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  6 reviews",
+      "url": "https://www.airbnb.com/rooms/1587234164290827698"
+    },
+    {
+      "id": "1521705483551838178",
+      "name": "Deluxe 1B Aire Apartment, Pool, Lake View",
+      "price": "$1,232,472 COP for 5 nights, originally $1,781,945 COP",
+      "rating": "4.81 out of 5 average rating,  21 reviews",
+      "url": "https://www.airbnb.com/rooms/1521705483551838178"
+    },
+    {
+      "id": "1654582124262469435",
+      "name": "Private Room Wifi+AC @Cartagena",
+      "price": "$850,000 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1654582124262469435"
+    },
+    {
+      "id": "1556635374985155427",
+      "name": "Luxury Skyline OceanView-Close to Historic Centre",
+      "price": "$2,114,131 COP for 5 nights, originally $2,615,801 COP",
+      "rating": "4.95 out of 5 average rating,  22 reviews",
+      "url": "https://www.airbnb.com/rooms/1556635374985155427"
+    },
+    {
+      "id": "756641081565977196",
+      "name": "1 DoubleBed+Wifi+Kitchen+Private Bathroom Pax 2",
+      "price": "$490,000 COP for 5 nights, originally $750,743 COP",
+      "rating": "4.8 out of 5 average rating,  141 reviews",
+      "url": "https://www.airbnb.com/rooms/756641081565977196"
+    },
+    {
+      "id": "549420928834868518",
+      "name": "35flr Upscale Unique Apartment",
+      "price": "$1,976,604 COP for 5 nights",
+      "rating": "4.91 out of 5 average rating,  66 reviews",
+      "url": "https://www.airbnb.com/rooms/549420928834868518"
+    },
+    {
+      "id": "30556446",
+      "name": "Private Cabana in front of the sea! Rincón del Mar",
+      "price": "$1,369,413 COP for 5 nights, originally $1,575,869 COP",
+      "rating": "4.95 out of 5 average rating,  213 reviews",
+      "url": "https://www.airbnb.com/rooms/30556446"
+    },
+    {
+      "id": "1616196114857545263",
+      "name": "Habitacion Privada con Desayuno Incluido",
+      "price": "$505,000 COP for 5 nights",
+      "rating": "4.8 out of 5 average rating,  5 reviews",
+      "url": "https://www.airbnb.com/rooms/1616196114857545263"
+    },
+    {
+      "id": "1636206810590503129",
+      "name": "2-Bedroom Sea View + Rooftop Jacuzzi | Boutique Design",
+      "price": "$1,509,778 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  8 reviews",
+      "url": "https://www.airbnb.com/rooms/1636206810590503129"
+    },
+    {
+      "id": "996542387715674838",
+      "name": "Casa Estribos | Stylish house inside Walled City!",
+      "price": "$2,782,309 COP for 5 nights, originally $3,053,756 COP",
+      "rating": "4.93 out of 5 average rating,  137 reviews",
+      "url": "https://www.airbnb.com/rooms/996542387715674838"
+    },
+    {
+      "id": "1187308586218143999",
+      "name": "Loft on the 13th floor, swimming pool · 10 min to the Historic Center",
+      "price": "$1,121,777 COP for 5 nights, originally $1,380,082 COP",
+      "rating": "4.89 out of 5 average rating,  129 reviews",
+      "url": "https://www.airbnb.com/rooms/1187308586218143999"
+    },
+    {
+      "id": "1310146591477849760",
+      "name": "Old City Luxury Loft! 2",
+      "price": "$1,910,535 COP for 5 nights, originally $2,825,695 COP",
+      "rating": "4.95 out of 5 average rating,  95 reviews",
+      "url": "https://www.airbnb.com/rooms/1310146591477849760"
+    },
+    {
+      "id": "1592191569748025138",
+      "name": "Apartasuite cerca de Gestsemaní/Centro Histórico",
+      "price": "$888,559 COP for 5 nights, originally $1,269,370 COP",
+      "rating": "4.8 out of 5 average rating,  10 reviews",
+      "url": "https://www.airbnb.com/rooms/1592191569748025138"
+    },
+    {
+      "id": "1262584962676757335",
+      "name": "Tropical retreat & ocean view, Cartagena",
+      "price": "$1,303,225 COP for 5 nights",
+      "rating": "4.94 out of 5 average rating,  54 reviews",
+      "url": "https://www.airbnb.com/rooms/1262584962676757335"
+    },
+    {
+      "id": "48179629",
+      "name": "30Flr Ocean-deco Seaview Morros City/Bocagrande",
+      "price": "$2,587,643 COP for 5 nights",
+      "rating": "4.89 out of 5 average rating,  323 reviews",
+      "url": "https://www.airbnb.com/rooms/48179629"
+    },
+    {
+      "id": "1318500741860591501",
+      "name": "An amazing luxury loft with direct access to the sea",
+      "price": "$1,500,648 COP for 5 nights, originally $1,776,043 COP",
+      "rating": "4.96 out of 5 average rating,  26 reviews",
+      "url": "https://www.airbnb.com/rooms/1318500741860591501"
+    },
+    {
+      "id": "1236535628864187865",
+      "name": "25flr Seaview Visitors Allowed at PalmSunset",
+      "price": "$1,897,605 COP for 5 nights, originally $2,972,084 COP",
+      "rating": "4.8 out of 5 average rating,  44 reviews",
+      "url": "https://www.airbnb.com/rooms/1236535628864187865"
+    },
+    {
+      "id": "1573498037539596057",
+      "name": "Cartagena Beach Resort 620",
+      "price": "$1,191,971 COP for 5 nights, originally $1,312,189 COP",
+      "rating": "4.81 out of 5 average rating,  16 reviews",
+      "url": "https://www.airbnb.com/rooms/1573498037539596057"
+    },
+    {
+      "id": "1474221910828183146",
+      "name": "Versace Oceanfront Escape + Jacuzzi!",
+      "price": "$3,014,581 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  15 reviews",
+      "url": "https://www.airbnb.com/rooms/1474221910828183146"
+    },
+    {
+      "id": "1578675453066103777",
+      "name": "w* | Spotless Loft in the Heart of Bocagrande",
+      "price": "$1,167,107 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  8 reviews",
+      "url": "https://www.airbnb.com/rooms/1578675453066103777"
+    },
+    {
+      "id": "1617713860109254600",
+      "name": "Modern Apartment with Pool, A/C, and TV in Laguito",
+      "price": "$1,268,118 COP for 5 nights, originally $1,538,105 COP",
+      "rating": "5.0 out of 5 average rating,  5 reviews",
+      "url": "https://www.airbnb.com/rooms/1617713860109254600"
+    },
+    {
+      "id": "1404385085018010087",
+      "name": "Make this apartment your favorite place in Laguito",
+      "price": "$1,198,236 COP for 5 nights",
+      "rating": "4.83 out of 5 average rating,  35 reviews",
+      "url": "https://www.airbnb.com/rooms/1404385085018010087"
+    },
+    {
+      "id": "18004666",
+      "name": "Beautiful Oceanfront Studio Apartment in Laguito",
+      "price": "$1,009,942 COP for 5 nights",
+      "rating": "4.59 out of 5 average rating,  271 reviews",
+      "url": "https://www.airbnb.com/rooms/18004666"
+    },
+    {
+      "id": "1670370163514292461",
+      "name": "LuxMare Penthouse · Pool, Jacuzzi & Sea Views",
+      "price": "$17,082,365 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  4 reviews",
+      "url": "https://www.airbnb.com/rooms/1670370163514292461"
+    },
+    {
+      "id": "1123932474271496249",
+      "name": "Charming • Lovely view • Pool • Beach 607",
+      "price": "$1,247,588 COP for 5 nights, originally $1,467,750 COP",
+      "rating": "4.84 out of 5 average rating,  63 reviews",
+      "url": "https://www.airbnb.com/rooms/1123932474271496249"
+    },
+    {
+      "id": "1313070678439402043",
+      "name": "w* | Pristine 2BR w/ Lovely Terrace in Bocagrande",
+      "price": "$1,485,746 COP for 5 nights, originally $1,685,821 COP",
+      "rating": "4.89 out of 5 average rating,  45 reviews",
+      "url": "https://www.airbnb.com/rooms/1313070678439402043"
+    },
+    {
+      "id": "1631366502630941768",
+      "name": "Coastal Comfort",
+      "price": "$2,046,131 COP for 5 nights, originally $2,243,131 COP",
+      "rating": "4.88 out of 5 average rating,  17 reviews",
+      "url": "https://www.airbnb.com/rooms/1631366502630941768"
+    },
+    {
+      "id": "681342155359728064",
+      "name": "Stylish & Renovated Condo in El Laguito, Cartagena",
+      "price": "$1,360,756 COP for 5 nights",
+      "rating": "4.91 out of 5 average rating,  110 reviews",
+      "url": "https://www.airbnb.com/rooms/681342155359728064"
+    },
+    {
+      "id": "1165346558390447926",
+      "name": "32nd floor amazing views in Laguito",
+      "price": "$1,920,715 COP for 5 nights, originally $2,097,948 COP",
+      "rating": "4.88 out of 5 average rating,  41 reviews",
+      "url": "https://www.airbnb.com/rooms/1165346558390447926"
+    },
+    {
+      "id": "1474766713188847998",
+      "name": "Modern and very cozy loft with panoramic views",
+      "price": "$1,350,583 COP for 5 nights",
+      "rating": "4.89 out of 5 average rating,  35 reviews",
+      "url": "https://www.airbnb.com/rooms/1474766713188847998"
+    },
+    {
+      "id": "1311535622468418653",
+      "name": "33rd Floor City & Ocean View | Sunset + Old Town",
+      "price": "$2,432,000 COP for 5 nights",
+      "rating": "4.95 out of 5 average rating,  97 reviews",
+      "url": "https://www.airbnb.com/rooms/1311535622468418653"
+    },
+    {
+      "id": "1096272610615497434",
+      "name": "Nenka's Colonial Loft 3 - Rooftop Historic Center",
+      "price": "$1,759,500 COP for 5 nights, originally $2,070,000 COP",
+      "rating": "4.89 out of 5 average rating,  182 reviews",
+      "url": "https://www.airbnb.com/rooms/1096272610615497434"
+    },
+    {
+      "id": "1168110339509240069",
+      "name": "Seaside Escape *Cartagena* 2bed 2bad + AC",
+      "price": "$1,612,979 COP for 5 nights, originally $1,746,362 COP",
+      "rating": "4.82 out of 5 average rating,  38 reviews",
+      "url": "https://www.airbnb.com/rooms/1168110339509240069"
+    },
+    {
+      "id": "19587228",
+      "name": "7-Nice apartment. Laguito, beautiful view of Laguito",
+      "price": "$1,420,766 COP for 5 nights",
+      "rating": "4.91 out of 5 average rating,  267 reviews",
+      "url": "https://www.airbnb.com/rooms/19587228"
+    },
+    {
+      "id": "23810613",
+      "name": "The Sea and its Music",
+      "price": "$1,574,149 COP for 5 nights",
+      "rating": "4.89 out of 5 average rating,  99 reviews",
+      "url": "https://www.airbnb.com/rooms/23810613"
+    },
+    {
+      "id": "1242847493569466836",
+      "name": "Spectacular City Views -Prime Location-Clock Towe",
+      "price": "$1,934,063 COP for 5 nights",
+      "rating": "4.8 out of 5 average rating,  90 reviews",
+      "url": "https://www.airbnb.com/rooms/1242847493569466836"
+    },
+    {
+      "id": "53436362",
+      "name": "APARTMENT IN CARTAGENA - COLOMBIA",
+      "price": "$874,355 COP for 5 nights, originally $1,054,100 COP",
+      "rating": "4.72 out of 5 average rating,  236 reviews",
+      "url": "https://www.airbnb.com/rooms/53436362"
+    },
+    {
+      "id": "797237877017729701",
+      "name": "Total luxury beachfront",
+      "price": "$1,928,590 COP for 5 nights",
+      "rating": "4.85 out of 5 average rating,  102 reviews",
+      "url": "https://www.airbnb.com/rooms/797237877017729701"
+    },
+    {
+      "id": "712364068628259762",
+      "name": "EntreMares Room with terrace and private bathroom.",
+      "price": "$741,766 COP for 5 nights, originally $842,234 COP",
+      "rating": "4.99 out of 5 average rating,  142 reviews",
+      "url": "https://www.airbnb.com/rooms/712364068628259762"
+    },
+    {
+      "id": "1055341118907858570",
+      "name": "Beautiful apartment, with a sea view",
+      "price": "$1,072,707 COP for 5 nights",
+      "rating": "4.8 out of 5 average rating,  5 reviews",
+      "url": "https://www.airbnb.com/rooms/1055341118907858570"
+    },
+    {
+      "id": "52517279",
+      "name": "Your luxury retreat in Cartagena, Bocagrande",
+      "price": "$2,330,175 COP for 5 nights",
+      "rating": "4.96 out of 5 average rating,  93 reviews",
+      "url": "https://www.airbnb.com/rooms/52517279"
+    },
+    {
+      "id": "1549332272902949186",
+      "name": "Apartment in the lagoon",
+      "price": "$1,141,177 COP for 5 nights, originally $1,374,205 COP",
+      "rating": "5.0 out of 5 average rating,  10 reviews",
+      "url": "https://www.airbnb.com/rooms/1549332272902949186"
+    },
+    {
+      "id": "1544618965690447663",
+      "name": "Cartagena Beach exclusive Resort & Residences",
+      "price": "$1,141,177 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  26 reviews",
+      "url": "https://www.airbnb.com/rooms/1544618965690447663"
+    },
+    {
+      "id": "1542267559664118964",
+      "name": "180° Oceanfront • Balcony • Sunset Views –Palmetto",
+      "price": "$2,105,472 COP for 5 nights",
+      "rating": "4.78 out of 5 average rating,  18 reviews",
+      "url": "https://www.airbnb.com/rooms/1542267559664118964"
+    },
+    {
+      "id": "741947231841104008",
+      "name": "36th floor, Beautiful, incredible sunsets views",
+      "price": "$2,546,000 COP for 5 nights",
+      "rating": "4.89 out of 5 average rating,  193 reviews",
+      "url": "https://www.airbnb.com/rooms/741947231841104008"
+    },
+    {
+      "id": "52933037",
+      "name": "Cartagena Beach Flat: with the best ocean view",
+      "price": "$2,447,825 COP for 5 nights",
+      "rating": "4.91 out of 5 average rating,  46 reviews",
+      "url": "https://www.airbnb.com/rooms/52933037"
+    },
+    {
+      "id": "1316148066226248686",
+      "name": "Oceanfront • Balcony • Pool • Epic Views",
+      "price": "$1,750,194 COP for 5 nights, originally $1,911,936 COP",
+      "rating": "5.0 out of 5 average rating,  66 reviews",
+      "url": "https://www.airbnb.com/rooms/1316148066226248686"
+    },
+    {
+      "id": "1474228172435904392",
+      "name": "Scarface Loft • Jacuzzi & Ocean Views!",
+      "price": "$3,118,102 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  21 reviews",
+      "url": "https://www.airbnb.com/rooms/1474228172435904392"
+    },
+    {
+      "id": "28937953",
+      "name": "Premium Sunset Views | 22F Seafront | AC+Fast WiFi",
+      "price": "$1,614,720 COP for 5 nights",
+      "rating": "4.86 out of 5 average rating,  316 reviews",
+      "url": "https://www.airbnb.com/rooms/28937953"
+    },
+    {
+      "id": "1523260702042106903",
+      "name": "Large apartment overlooking the lake in Cartagena",
+      "price": "$1,768,825 COP for 5 nights",
+      "rating": "4.95 out of 5 average rating,  20 reviews",
+      "url": "https://www.airbnb.com/rooms/1523260702042106903"
+    },
+    {
+      "id": "1409499931639677600",
+      "name": "La Bita Ecoloadge and Dive 2",
+      "price": "$833,060 COP for 5 nights, originally $903,367 COP",
+      "rating": "5.0 out of 5 average rating,  11 reviews",
+      "url": "https://www.airbnb.com/rooms/1409499931639677600"
+    },
+    {
+      "id": "609247130761092040",
+      "name": "Spectacular view to rest",
+      "price": "$1,597,648 COP for 5 nights",
+      "rating": "4.88 out of 5 average rating,  165 reviews",
+      "url": "https://www.airbnb.com/rooms/609247130761092040"
+    },
+    {
+      "id": "1116839433544297134",
+      "name": "EntreMares2, loft, playas, Parking",
+      "price": "$895,824 COP for 5 nights",
+      "rating": "4.94 out of 5 average rating,  79 reviews",
+      "url": "https://www.airbnb.com/rooms/1116839433544297134"
+    },
+    {
+      "id": "1192712083767054654",
+      "name": "by Calamari Homes - Murano Elite 2402 Bocagrande",
+      "price": "$1,600,000 COP for 5 nights",
+      "rating": "4.85 out of 5 average rating,  60 reviews",
+      "url": "https://www.airbnb.com/rooms/1192712083767054654"
+    },
+    {
+      "id": "40588258",
+      "name": "Gorgeous Renovated Apt. Amazing Sunset/OceanView",
+      "price": "$1,107,084 COP for 5 nights",
+      "rating": "4.88 out of 5 average rating,  224 reviews",
+      "url": "https://www.airbnb.com/rooms/40588258"
+    },
+    {
+      "id": "40613515",
+      "name": "Amazing Sunset/OcenView Apt. Great location",
+      "price": "$1,083,335 COP for 5 nights",
+      "rating": "4.8 out of 5 average rating,  191 reviews",
+      "url": "https://www.airbnb.com/rooms/40613515"
+    },
+    {
+      "id": "1628315733693218525",
+      "name": "Colonial Private Aparta-Suite",
+      "price": "$1,463,560 COP for 5 nights, originally $1,825,698 COP",
+      "rating": "5.0 out of 5 average rating,  5 reviews",
+      "url": "https://www.airbnb.com/rooms/1628315733693218525"
+    },
+    {
+      "id": "1578602203819695785",
+      "name": "w* | Dreamlike Loft in the Heart of Bocagrande",
+      "price": "$1,041,134 COP for 5 nights, originally $1,148,582 COP",
+      "rating": "5.0 out of 5 average rating,  9 reviews",
+      "url": "https://www.airbnb.com/rooms/1578602203819695785"
+    },
+    {
+      "id": "1592870609395730621",
+      "name": "w* | Amazing 1BR in the Heart of Bocagrande",
+      "price": "$1,081,890 COP for 5 nights, originally $1,326,426 COP",
+      "rating": "4.85 out of 5 average rating,  13 reviews",
+      "url": "https://www.airbnb.com/rooms/1592870609395730621"
+    },
+    {
+      "id": "1118336369181264153",
+      "name": "EntreMares3, loft, playas, Parking, zona segura",
+      "price": "$781,707 COP for 5 nights",
+      "rating": "4.99 out of 5 average rating,  105 reviews",
+      "url": "https://www.airbnb.com/rooms/1118336369181264153"
+    },
+    {
+      "id": "1669803436711619179",
+      "name": "w* | Charming 2BR w/ Pool & Terrace in Getsemani",
+      "price": "$2,097,087 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1669803436711619179"
+    },
+    {
+      "id": "1621900938186100194",
+      "name": "Apartment with Direct Ocean View 405",
+      "price": "$895,824 COP for 5 nights",
+      "rating": "4.8 out of 5 average rating,  5 reviews",
+      "url": "https://www.airbnb.com/rooms/1621900938186100194"
+    },
+    {
+      "id": "1581988158049421111",
+      "name": "Elegant Modern Condo, Ocean Views in El Laguito",
+      "price": "$1,660,404 COP for 5 nights, originally $1,993,863 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1581988158049421111"
+    },
+    {
+      "id": "1006705082626457337",
+      "name": "Charming apartment with hot water and lake view",
+      "price": "$1,061,295 COP for 5 nights, originally $1,492,189 COP",
+      "rating": "4.64 out of 5 average rating,  28 reviews",
+      "url": "https://www.airbnb.com/rooms/1006705082626457337"
+    },
+    {
+      "id": "1299240706441315150",
+      "name": "New 1BR apartment in Walled city",
+      "price": "$1,785,673 COP for 5 nights, originally $2,799,394 COP",
+      "rating": "4.88 out of 5 average rating,  68 reviews",
+      "url": "https://www.airbnb.com/rooms/1299240706441315150"
+    },
+    {
+      "id": "1578538546772829147",
+      "name": "Oceanfront Luxury I Private Jacuzzi I 35th Floor",
+      "price": "$3,007,003 COP for 5 nights, originally $3,818,670 COP",
+      "rating": "",
+      "url": "https://www.airbnb.com/rooms/1578538546772829147"
+    },
+    {
+      "id": "1664845610773848991",
+      "name": "Bocagrande – Spacious apartment close to the beach.",
+      "price": "$1,416,201 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1664845610773848991"
+    },
+    {
+      "id": "1673991016842115031",
+      "name": "Ocean view, Bocagrande | 4 guests | Near a GREAT beach",
+      "price": "$1,837,295 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1673991016842115031"
+    },
+    {
+      "id": "1555314148340755924",
+      "name": "One-bedroom apartment with lake and ocean views.",
+      "price": "$1,093,476 COP for 5 nights",
+      "rating": "4.92 out of 5 average rating,  12 reviews",
+      "url": "https://www.airbnb.com/rooms/1555314148340755924"
+    },
+    {
+      "id": "1662776349120519258",
+      "name": "Comfort Double Room Fan – Short Stay Travelers",
+      "price": "$1,524,613 COP for 5 nights, originally $1,858,613 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1662776349120519258"
+    },
+    {
+      "id": "581649379803833894",
+      "name": "2 bedroom seaview Mirador",
+      "price": "$1,759,923 COP for 5 nights",
+      "rating": "4.97 out of 5 average rating,  38 reviews",
+      "url": "https://www.airbnb.com/rooms/581649379803833894"
+    },
+    {
+      "id": "1205807486262259792",
+      "name": "Suite Apartment 1 | Private pool in Walled City",
+      "price": "$1,802,902 COP for 5 nights",
+      "rating": "4.96 out of 5 average rating,  130 reviews",
+      "url": "https://www.airbnb.com/rooms/1205807486262259792"
+    },
+    {
+      "id": "1061083288618779943",
+      "name": "Luxury cartagena dominique 705",
+      "price": "$1,313,785 COP for 5 nights, originally $1,780,044 COP",
+      "rating": "4.94 out of 5 average rating,  70 reviews",
+      "url": "https://www.airbnb.com/rooms/1061083288618779943"
+    },
+    {
+      "id": "1674720413111653640",
+      "name": "Beautiful 2BR Apartment beachfront in Bocagrande",
+      "price": "$2,473,525 COP for 5 nights, originally $2,817,359 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1674720413111653640"
+    },
+    {
+      "id": "1582264310211591774",
+      "name": "Luxury 1BR. LaguitoBeach. ocean view!.",
+      "price": "$2,360,000 COP for 5 nights",
+      "rating": "4.67 out of 5 average rating,  3 reviews",
+      "url": "https://www.airbnb.com/rooms/1582264310211591774"
+    },
+    {
+      "id": "1205843097811086917",
+      "name": "Suite Apartment 7 | private pool in Walled City",
+      "price": "$1,838,471 COP for 5 nights",
+      "rating": "4.95 out of 5 average rating,  150 reviews",
+      "url": "https://www.airbnb.com/rooms/1205843097811086917"
+    },
+    {
+      "id": "1578610625649262661",
+      "name": "w* | Startling Loft in the Heart of Bocagrande",
+      "price": "$1,152,287 COP for 5 nights, originally $1,263,440 COP",
+      "rating": "4.91 out of 5 average rating,  11 reviews",
+      "url": "https://www.airbnb.com/rooms/1578610625649262661"
+    },
+    {
+      "id": "1515540765872979331",
+      "name": "Luxury Ocean-View Apartment in Cartagena – 5 min to the airport",
+      "price": "$7,217,558 COP for 5 nights",
+      "rating": "4.97 out of 5 average rating,  59 reviews",
+      "url": "https://www.airbnb.com/rooms/1515540765872979331"
+    },
+    {
+      "id": "1633459680073453506",
+      "name": "Beachside Escape in Cartagena | 202",
+      "price": "$760,000 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1633459680073453506"
+    },
+    {
+      "id": "45775197",
+      "name": "MarMulata House (1)",
+      "price": "$1,126,294 COP for 5 nights, originally $1,322,443 COP",
+      "rating": "4.61 out of 5 average rating,  430 reviews",
+      "url": "https://www.airbnb.com/rooms/45775197"
+    },
+    {
+      "id": "1640674602486647256",
+      "name": "Beachfront Loft | El Laguito, Cartagena",
+      "price": "$1,012,000 COP for 5 nights, originally $1,144,857 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1640674602486647256"
+    },
+    {
+      "id": "1167469636792272927",
+      "name": "Casa O Carbonera Luxury Boutique House",
+      "price": "$10,221,186 COP for 5 nights, originally $20,187,906 COP",
+      "rating": "4.98 out of 5 average rating,  81 reviews",
+      "url": "https://www.airbnb.com/rooms/1167469636792272927"
+    },
+    {
+      "id": "1141790157662412298",
+      "name": "Room near airport and beach private bathroom AC",
+      "price": "$512,389 COP for 5 nights, originally $641,755 COP",
+      "rating": "4.9 out of 5 average rating,  159 reviews",
+      "url": "https://www.airbnb.com/rooms/1141790157662412298"
+    },
+    {
+      "id": "5917211",
+      "name": "Authentic View, Perfect Location .",
+      "price": "$1,843,288 COP for 5 nights, originally $2,037,806 COP",
+      "rating": "4.89 out of 5 average rating,  302 reviews",
+      "url": "https://www.airbnb.com/rooms/5917211"
+    },
+    {
+      "id": "1479125317322756281",
+      "name": "Luxury oceanfront apartment in Bocagrande",
+      "price": "$2,466,084 COP for 5 nights, originally $2,705,771 COP",
+      "rating": "4.97 out of 5 average rating,  33 reviews",
+      "url": "https://www.airbnb.com/rooms/1479125317322756281"
+    },
+    {
+      "id": "1462312732630992473",
+      "name": "Balcony to the Horizon",
+      "price": "$1,358,513 COP for 5 nights, originally $1,729,023 COP",
+      "rating": "5.0 out of 5 average rating,  8 reviews",
+      "url": "https://www.airbnb.com/rooms/1462312732630992473"
+    },
+    {
+      "id": "1554447711536971081",
+      "name": "Ocean View/Center | 2 bedrooms 2 bathrooms - 24-hour concierge",
+      "price": "$981,325 COP for 5 nights, originally $1,162,806 COP",
+      "rating": "4.87 out of 5 average rating,  15 reviews",
+      "url": "https://www.airbnb.com/rooms/1554447711536971081"
+    },
+    {
+      "id": "1471035027842469990",
+      "name": "Cartagena Gem only 3 min from Playa Hollywood",
+      "price": "$2,669,599 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  29 reviews",
+      "url": "https://www.airbnb.com/rooms/1471035027842469990"
+    },
+    {
+      "id": "1595019375218219675",
+      "name": "w* | Elegant Loft w/ Balcony in Bocagrande",
+      "price": "$1,137,466 COP for 5 nights, originally $1,458,884 COP",
+      "rating": "4.88 out of 5 average rating,  8 reviews",
+      "url": "https://www.airbnb.com/rooms/1595019375218219675"
+    },
+    {
+      "id": "1039959205209038967",
+      "name": "Casa O Getsemani Luxury Boutique House",
+      "price": "$8,692,314 COP for 5 nights",
+      "rating": "4.99 out of 5 average rating,  115 reviews",
+      "url": "https://www.airbnb.com/rooms/1039959205209038967"
+    },
+    {
+      "id": "1050773851861524900",
+      "name": "Direct access to the beach, private Jacuzzi, and swimming pool",
+      "price": "$2,213,884 COP for 5 nights, originally $2,873,904 COP",
+      "rating": "4.93 out of 5 average rating,  138 reviews",
+      "url": "https://www.airbnb.com/rooms/1050773851861524900"
+    },
+    {
+      "id": "32528567",
+      "name": "Panoramic Stunning Seaview LOFT M. City",
+      "price": "$2,652,334 COP for 5 nights, originally $3,208,099 COP",
+      "rating": "4.91 out of 5 average rating,  336 reviews",
+      "url": "https://www.airbnb.com/rooms/32528567"
+    },
+    {
+      "id": "1065146238685494290",
+      "name": "29th Floor Ocean View | Sunset Balcony",
+      "price": "$2,484,500 COP for 5 nights",
+      "rating": "4.95 out of 5 average rating,  131 reviews",
+      "url": "https://www.airbnb.com/rooms/1065146238685494290"
+    },
+    {
+      "id": "23935926",
+      "name": "Beach Front 3BR Penthouse in Palmetto Beach ❄️ A/C",
+      "price": "$3,737,520 COP for 5 nights",
+      "rating": "4.86 out of 5 average rating,  343 reviews",
+      "url": "https://www.airbnb.com/rooms/23935926"
+    },
+    {
+      "id": "1631202413868283158",
+      "name": "Recently Renovated | 2 Suites + Breathtaking View",
+      "price": "$2,012,055 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  3 reviews",
+      "url": "https://www.airbnb.com/rooms/1631202413868283158"
+    },
+    {
+      "id": "1352459000303737868",
+      "name": "Walk to Beach|BalconOceanView|5mins to HistoricCen",
+      "price": "$2,620,988 COP for 5 nights, originally $2,912,209 COP",
+      "rating": "5.0 out of 5 average rating,  68 reviews",
+      "url": "https://www.airbnb.com/rooms/1352459000303737868"
+    },
+    {
+      "id": "1204759864979464564",
+      "name": "Modern Villa with Private Pool-Coveñas Sucre",
+      "price": "$2,684,000 COP for 5 nights, originally $3,050,000 COP",
+      "rating": "4.93 out of 5 average rating,  86 reviews",
+      "url": "https://www.airbnb.com/rooms/1204759864979464564"
+    },
+    {
+      "id": "1432804195031330320",
+      "name": "Casa Bianca",
+      "price": "$2,335,000 COP for 5 nights, originally $2,605,168 COP",
+      "rating": "5.0 out of 5 average rating,  31 reviews",
+      "url": "https://www.airbnb.com/rooms/1432804195031330320"
+    },
+    {
+      "id": "935385706674818530",
+      "name": "Morros City: 22nd-Floor with Stunning Ocean Views",
+      "price": "$2,074,857 COP for 5 nights, originally $2,349,034 COP",
+      "rating": "4.89 out of 5 average rating,  128 reviews",
+      "url": "https://www.airbnb.com/rooms/935385706674818530"
+    },
+    {
+      "id": "1629866209497309009",
+      "name": "Private Rooftop + Jacuzzi | Ocean View | Beach",
+      "price": "$1,400,795 COP for 5 nights",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1629866209497309009"
+    },
+    {
+      "id": "17864851",
+      "name": "Penthouse • Private pool • Ocean view • Beach 1803",
+      "price": "$7,887,150 COP for 5 nights, originally $9,279,000 COP",
+      "rating": "4.87 out of 5 average rating,  218 reviews",
+      "url": "https://www.airbnb.com/rooms/17864851"
+    },
+    {
+      "id": "775247629009003378",
+      "name": "Modern apartment in the lagoon, ocean view.",
+      "price": "$1,445,417 COP for 5 nights",
+      "rating": "4.79 out of 5 average rating,  209 reviews",
+      "url": "https://www.airbnb.com/rooms/775247629009003378"
+    },
+    {
+      "id": "1613139989751534921",
+      "name": "Casa O By The Bay",
+      "price": "$8,922,326 COP for 7 nights, originally $9,736,967 COP",
+      "rating": "5.0 out of 5 average rating,  7 reviews",
+      "url": "https://www.airbnb.com/rooms/1613139989751534921"
+    },
+    {
+      "id": "1661132813586964989",
+      "name": "Duplex Penthouse | 32nd Floor, Oceanfront",
+      "price": "$3,085,743 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  4 reviews",
+      "url": "https://www.airbnb.com/rooms/1661132813586964989"
+    },
+    {
+      "id": "1592797851156628870",
+      "name": "w* | Premium Luxury 2BR in the Heart of Bocagrande",
+      "price": "$1,619,129 COP for 5 nights, originally $2,610,861 COP",
+      "rating": "5.0 out of 5 average rating,  4 reviews",
+      "url": "https://www.airbnb.com/rooms/1592797851156628870"
+    },
+    {
+      "id": "24396462",
+      "name": "23fl Deluxe Loft ★Morros City/Bocagrande★",
+      "price": "$1,707,866 COP for 5 nights, originally $2,541,514 COP",
+      "rating": "4.85 out of 5 average rating,  424 reviews",
+      "url": "https://www.airbnb.com/rooms/24396462"
+    },
+    {
+      "id": "593519717599694652",
+      "name": "Sun, sea and beach in Bocagrande luxury apartment 35",
+      "price": "$2,322,296 COP for 5 nights, originally $2,966,839 COP",
+      "rating": "4.91 out of 5 average rating,  177 reviews",
+      "url": "https://www.airbnb.com/rooms/593519717599694652"
+    },
+    {
+      "id": "1652208916910844234",
+      "name": "Extraordinary apartment with ocean views",
+      "price": "$1,713,478 COP for 5 nights, originally $1,896,761 COP",
+      "rating": "5.0 out of 5 average rating,  4 reviews",
+      "url": "https://www.airbnb.com/rooms/1652208916910844234"
+    },
+    {
+      "id": "1538109432156973166",
+      "name": "Relax, Recharge and Enjoy Cartagena's Oceanview",
+      "price": "$2,359,955 COP for 5 nights",
+      "rating": "5.0 out of 5 average rating,  17 reviews",
+      "url": "https://www.airbnb.com/rooms/1538109432156973166"
+    },
+    {
+      "id": "1453612500972868293",
+      "name": "TopRated Suite|Stunning Panoramic Ocean City Views",
+      "price": "$1,800,679 COP for 5 nights, originally $2,556,520 COP",
+      "rating": "5.0 out of 5 average rating,  43 reviews",
+      "url": "https://www.airbnb.com/rooms/1453612500972868293"
+    },
+    {
+      "id": "850856501011190839",
+      "name": "Exceptional View, Splendid Sunset!",
+      "price": "$1,630,245 COP for 5 nights, originally $1,879,721 COP",
+      "rating": "4.89 out of 5 average rating,  74 reviews",
+      "url": "https://www.airbnb.com/rooms/850856501011190839"
+    },
+    {
+      "id": "1373858476357931888",
+      "name": "Steps from BeachlOcean ViewlPool GymlBest Location",
+      "price": "$1,755,106 COP for 5 nights, originally $2,141,548 COP",
+      "rating": "4.96 out of 5 average rating,  48 reviews",
+      "url": "https://www.airbnb.com/rooms/1373858476357931888"
+    },
+    {
+      "id": "27401382",
+      "name": "New Apartment next to the Hilton and Caribe Hotels",
+      "price": "$2,071,256 COP for 5 nights, originally $2,403,259 COP",
+      "rating": "4.93 out of 5 average rating,  211 reviews",
+      "url": "https://www.airbnb.com/rooms/27401382"
+    },
+    {
+      "id": "1672873635195567713",
+      "name": "Trevi Condo Penthouse – Serena del Mar.",
+      "price": "$848,000 COP for 5 nights, originally $1,060,000 COP",
+      "rating": "New place to stay",
+      "url": "https://www.airbnb.com/rooms/1672873635195567713"
+    }
+  ]
+}
