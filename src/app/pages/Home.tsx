@@ -18,20 +18,16 @@ import { useAuth } from "../../contexts/AuthContext";
 function HomeLoadingScreen() {
   return (
     <div
-      className="relative flex min-h-screen items-center justify-center overflow-hidden bg-slate-950"
+      className="luxury-app-bg relative flex min-h-screen items-center justify-center overflow-hidden"
       style={{ minHeight: "calc(var(--vh, 1vh) * 100)" }}
     >
-      <div className="absolute inset-0 bg-gradient-to-br from-slate-950 via-blue-950 to-slate-900" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(37,99,235,0.12),transparent_48%)]" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_80%,rgba(6,182,212,0.14),transparent_42%)]" />
-
       <div className="relative z-10 flex flex-col items-center gap-4 text-center">
-        <div className="flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-br from-blue-500/30 via-cyan-400/20 to-slate-950 border border-white/10 shadow-2xl shadow-blue-950/50">
-          <div className="h-10 w-10 rounded-full border-2 border-cyan-200/70 border-t-transparent animate-spin" />
+        <div className="flex h-20 w-20 items-center justify-center rounded-lg border border-[#ead7b5]/24 bg-[#100d09]/80 shadow-2xl shadow-black/50">
+          <div className="h-10 w-10 rounded-full border-2 border-[#dec28b]/70 border-t-transparent animate-spin" />
         </div>
         <div>
-          <p className="text-base font-semibold text-white">Preparando tu viaje</p>
-          <p className="mt-1 text-sm text-slate-300">Cargando tu sesión y las secciones principales...</p>
+          <p className="text-base font-semibold text-[#f4ead8]">Preparando tu viaje</p>
+          <p className="mt-1 text-sm text-[#b7a88f]">Cargando tu sesion y las secciones principales...</p>
         </div>
       </div>
     </div>
@@ -41,7 +37,6 @@ function HomeLoadingScreen() {
 export function Home() {
   const navigate = useNavigate();
   const { isAuthReady, user } = useAuth();
-  const [isMobile, setIsMobile] = useState(false);
   const { t } = useLanguage();
   const [showNotifications, setShowNotifications] = useState(false);
   const [showUserMenu, setShowUserMenu] = useState(false);
@@ -50,10 +45,6 @@ export function Home() {
   const [notificationsError, setNotificationsError] = useState<string | null>(null);
 
   useEffect(() => {
-    const checkMobile = () => setIsMobile(window.innerWidth < 768);
-    checkMobile();
-    window.addEventListener('resize', checkMobile);
-
     // Fix for mobile address bar height
     const setHeight = () => {
       document.documentElement.style.setProperty('--vh', `${window.innerHeight * 0.01}px`);
@@ -62,7 +53,6 @@ export function Home() {
     window.addEventListener('resize', setHeight);
 
     return () => {
-      window.removeEventListener('resize', checkMobile);
       window.removeEventListener('resize', setHeight);
     };
   }, []);
@@ -166,7 +156,7 @@ export function Home() {
 
   return (
     <div
-      className="safe-area-shell relative flex flex-col overflow-hidden bg-gradient-to-br from-slate-950 via-blue-950 to-slate-900"
+      className="safe-area-shell luxury-app-bg relative flex flex-col overflow-hidden"
       style={{
         height: 'calc(var(--vh, 1vh) * 100)',
         boxSizing: 'border-box',
@@ -174,48 +164,26 @@ export function Home() {
     >
       <SideMenu isOpen={menuOpen} onClose={() => setMenuOpen(false)} />
 
-      {/* Background Effects - Simplified for maximum performance */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
-        <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_50%_0%,rgba(30,120,255,0.15),transparent_50%)]" />
-        {!isMobile && (
-          <div className="absolute bottom-0 right-0 w-full h-full bg-[radial-gradient(circle_at_80%_80%,rgba(0,100,255,0.1),transparent_50%)]" />
-        )}
-
-        {/* Simple CSS-only stars for better performance */}
-        <div className="stars-container opacity-30">
-          {Array.from({ length: isMobile ? 10 : 25 }).map((_, i) => (
-            <div
-              key={i}
-              className="absolute w-0.5 h-0.5 bg-white rounded-full animate-pulse"
-              style={{
-                top: `${Math.random() * 100}%`,
-                left: `${Math.random() * 100}%`,
-                animationDelay: `${Math.random() * 5}s`,
-                animationDuration: `${3 + Math.random() * 2}s`
-              }}
-            />
-          ))}
-        </div>
-      </div>
+      <div className="pointer-events-none absolute inset-0 z-0 bg-[linear-gradient(180deg,rgba(244,234,216,0.04),transparent_42%,rgba(141,74,64,0.05))]" />
 
       {/* Top Navigation Bar - Now relative in flex col */}
-      <header className="relative z-30 flex-shrink-0 bg-slate-950/40 backdrop-blur-3xl border-b border-white/5">
+      <header className="relative z-30 flex-shrink-0 border-b border-[#ead7b5]/12 bg-[#090705]/78 backdrop-blur-3xl">
         <div className="max-w-[2000px] mx-auto px-4 md:px-6 py-3 md:py-4 flex items-center justify-between">
           <div className="flex items-center gap-3 md:gap-4">
             <button
               onClick={() => setMenuOpen(true)}
-              className="p-2 hover:bg-white/5 active:scale-95 rounded-lg transition-all"
+              className="rounded-lg p-2 transition-all hover:bg-[#f4ead8]/8 active:scale-95"
               aria-label="Menu"
             >
-              <Menu className="w-5 h-5 text-white/80" />
+              <Menu className="w-5 h-5 text-[#e6d8c1]/85" />
             </button>
             <div className="flex items-center gap-2 md:gap-3">
-              <div className="w-8 h-8 md:w-9 md:h-9 rounded-full bg-gradient-to-br from-blue-500 via-cyan-500 to-indigo-500 flex items-center justify-center shadow-lg shadow-blue-500/20">
-                <span className="text-white text-[10px] md:text-xs font-bold font-mono">MTA</span>
+              <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-[#ead7b5]/24 bg-[#15100a] shadow-lg shadow-black/30 md:h-9 md:w-9">
+                <span className="text-[10px] font-bold text-[#dec28b] md:text-xs">MTA</span>
               </div>
               <div>
-                <h1 className="text-white font-semibold text-xs md:text-sm leading-tight">My Travel Assistance</h1>
-                <p className="text-gray-400 text-[10px] leading-tight sm:block hidden">{t('home.tagline')}</p>
+                <h1 className="text-xs font-semibold leading-tight text-[#f4ead8] md:text-sm">My Travel Assistance</h1>
+                <p className="hidden text-[10px] leading-tight text-[#b7a88f] sm:block">{t('home.tagline')}</p>
               </div>
             </div>
           </div>
@@ -230,12 +198,12 @@ export function Home() {
                   setShowUserMenu(false);
                   if (nextOpen) fetchNotifications();
                 }}
-                className={`p-2 hover:bg-white/5 active:scale-95 rounded-lg transition-all relative ${showNotifications ? 'bg-white/10' : ''}`}
+                className={`relative rounded-lg p-2 transition-all hover:bg-[#f4ead8]/8 active:scale-95 ${showNotifications ? 'bg-[#f4ead8]/10' : ''}`}
               >
-                <Bell className="w-4 h-4 md:w-5 md:h-5 text-white/80" />
+                <Bell className="w-4 h-4 text-[#e6d8c1]/85 md:w-5 md:h-5" />
                 {unreadNotifications.length > 0 && (
-                  <div className="absolute top-1.5 right-1.5 min-w-4 h-4 px-1 bg-cyan-500 rounded-full ring-2 ring-slate-950 flex items-center justify-center">
-                    <span className="text-[9px] leading-none font-bold text-white">
+                  <div className="absolute top-1.5 right-1.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#dec28b] px-1 ring-2 ring-[#090705]">
+                    <span className="text-[9px] font-bold leading-none text-[#100d09]">
                       {unreadNotifications.length > 9 ? "9+" : unreadNotifications.length}
                     </span>
                   </div>
@@ -250,14 +218,14 @@ export function Home() {
                       initial={{ opacity: 0, y: 10, scale: 0.95 }}
                       animate={{ opacity: 1, y: 0, scale: 1 }}
                       exit={{ opacity: 0, y: 10, scale: 0.95 }}
-                      className="absolute right-0 mt-2 w-72 md:w-80 bg-slate-900 border border-white/10 rounded-2xl shadow-2xl z-50 overflow-hidden"
+                      className="luxury-panel-strong absolute right-0 z-50 mt-2 w-72 overflow-hidden rounded-lg md:w-80"
                     >
-                      <div className="p-4 border-b border-white/5 bg-white/5">
-                        <h3 className="text-sm font-bold text-white">{t('home.notificationsTitle')}</h3>
+                      <div className="border-b border-[#ead7b5]/10 bg-[#f4ead8]/5 p-4">
+                        <h3 className="text-sm font-bold text-[#f4ead8]">{t('home.notificationsTitle')}</h3>
                       </div>
-                      <div className="max-h-96 overflow-y-auto">
+                      <div className="luxury-scrollbar max-h-96 overflow-y-auto">
                         {notificationsError && (
-                          <div className="p-4 text-xs text-red-300">
+                          <div className="p-4 text-xs text-[#f0beb7]">
                             {notificationsError}
                             <button onClick={fetchNotifications} className="ml-2 underline">
                               Reintentar
@@ -267,10 +235,10 @@ export function Home() {
 
                         {!notificationsError && notifications.length === 0 && (
                           <div className="p-8 text-center">
-                            <div className="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center mx-auto mb-3">
-                              <Bell className="w-6 h-6 text-gray-600" />
+                            <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-lg border border-[#ead7b5]/12 bg-[#f4ead8]/5">
+                              <Bell className="h-6 w-6 text-[#766a56]" />
                             </div>
-                            <p className="text-xs text-gray-500">{t('home.noNotifications')}</p>
+                            <p className="text-xs text-[#8f8069]">{t('home.noNotifications')}</p>
                           </div>
                         )}
 
@@ -278,21 +246,21 @@ export function Home() {
                           <button
                             key={notification.id}
                             onClick={() => openNotification(notification)}
-                            className="w-full p-4 flex items-start gap-3 text-left hover:bg-white/5 transition-colors border-b border-white/5 last:border-b-0"
+                            className="flex w-full items-start gap-3 border-b border-[#ead7b5]/8 p-4 text-left transition-colors last:border-b-0 hover:bg-[#f4ead8]/6"
                           >
                             <img
                               src={notification.actor_avatar}
                               alt={notification.actor_name}
-                              className="w-9 h-9 rounded-full border border-white/10"
+                              className="h-9 w-9 rounded-lg border border-[#ead7b5]/14 object-cover"
                             />
                             <div className="min-w-0 flex-1">
-                              <p className="text-xs text-gray-200 leading-relaxed">{notification.message}</p>
-                              <p className="text-[10px] text-gray-500 mt-1">
+                              <p className="text-xs leading-relaxed text-[#e6d8c1]">{notification.message}</p>
+                              <p className="mt-1 text-[10px] text-[#8f8069]">
                                 {new Date(notification.created_at).toLocaleString()}
                               </p>
                             </div>
                             {!notification.read_at && (
-                              <span className="mt-1 w-2 h-2 rounded-full bg-cyan-400 flex-shrink-0" />
+                              <span className="mt-1 h-2 w-2 flex-shrink-0 rounded-full bg-[#dec28b]" />
                             )}
                           </button>
                         ))}
@@ -306,9 +274,9 @@ export function Home() {
             {/* Settings */}
             <button
               onClick={() => navigate("/settings")}
-              className="p-2 hover:bg-white/5 rounded-lg transition-colors"
+              className="rounded-lg p-2 transition-colors hover:bg-[#f4ead8]/8"
             >
-              <Settings className="w-4 h-4 md:w-5 md:h-5 text-white/80" />
+              <Settings className="h-4 w-4 text-[#e6d8c1]/85 md:h-5 md:w-5" />
             </button>
 
             {/* User Avatar & Menu */}
@@ -318,16 +286,16 @@ export function Home() {
                   setShowUserMenu(!showUserMenu);
                   setShowNotifications(false);
                 }}
-                className={`w-8 h-8 md:w-9 md:h-9 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center cursor-pointer border border-white/10 shadow-lg hover:scale-105 active:scale-95 transition-all ${showUserMenu ? 'ring-2 ring-blue-500 ring-offset-2 ring-offset-slate-950' : ''}`}
+                className={`flex h-8 w-8 cursor-pointer items-center justify-center rounded-lg border border-[#ead7b5]/24 bg-[#15100a] shadow-lg shadow-black/30 transition-all hover:scale-105 active:scale-95 md:h-9 md:w-9 ${showUserMenu ? 'ring-2 ring-[#dec28b] ring-offset-2 ring-offset-[#090705]' : ''}`}
               >
                 {getUserAvatarUrl() ? (
                   <img
                     src={getUserAvatarUrl()}
                     alt={getUserName()}
-                    className="w-full h-full rounded-full object-cover"
+                    className="h-full w-full rounded-lg object-cover"
                   />
                 ) : (
-                  <span className="text-white text-xs font-bold font-mono">{getUserInitial()}</span>
+                  <span className="text-xs font-bold text-[#f4ead8]">{getUserInitial()}</span>
                 )}
               </div>
 
@@ -339,27 +307,27 @@ export function Home() {
                       initial={{ opacity: 0, y: 10, scale: 0.95 }}
                       animate={{ opacity: 1, y: 0, scale: 1 }}
                       exit={{ opacity: 0, y: 10, scale: 0.95 }}
-                      className="absolute right-0 mt-2 w-48 bg-slate-900 border border-white/10 rounded-2xl shadow-2xl z-50 overflow-hidden"
+                      className="luxury-panel-strong absolute right-0 z-50 mt-2 w-52 overflow-hidden rounded-lg"
                     >
-                      <div className="p-4 border-b border-white/5 flex items-center gap-3">
-                        <div className="w-8 h-8 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center">
+                      <div className="flex items-center gap-3 border-b border-[#ead7b5]/10 p-4">
+                        <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-[#ead7b5]/20 bg-[#15100a]">
                           {getUserAvatarUrl() ? (
                             <img
                               src={getUserAvatarUrl()}
                               alt={getUserName()}
-                              className="w-full h-full rounded-full object-cover"
+                              className="h-full w-full rounded-lg object-cover"
                             />
                           ) : (
-                            <span className="text-white text-[10px] font-bold">
+                            <span className="text-[10px] font-bold text-[#f4ead8]">
                               {getUserInitial()}
                             </span>
                           )}
                         </div>
                         <div className="min-w-0">
-                          <p className="text-xs font-bold text-white truncate">
+                          <p className="truncate text-xs font-bold text-[#f4ead8]">
                             {getUserName()}
                           </p>
-                          <p className="text-[10px] text-gray-500 truncate">{user?.email || "@traveler"}</p>
+                          <p className="truncate text-[10px] text-[#8f8069]">{user?.email || "@traveler"}</p>
                         </div>
                       </div>
                       <div className="p-1">
@@ -368,9 +336,9 @@ export function Home() {
                             setShowUserMenu(false);
                             navigate("/profile");
                           }}
-                          className="w-full flex items-center gap-2 p-3 text-gray-200 hover:bg-white/5 rounded-xl transition-colors text-sm font-medium"
+                          className="flex w-full items-center gap-2 rounded-lg p-3 text-sm font-medium text-[#e6d8c1] transition-colors hover:bg-[#f4ead8]/7"
                         >
-                          <div className="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center">
+                          <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-[#ead7b5]/10 bg-[#f4ead8]/5">
                             <User className="w-4 h-4" />
                           </div>
                           Mi perfil
@@ -378,9 +346,9 @@ export function Home() {
                         <button
                           onClick={handleLogout}
                           disabled={logoutLoading}
-                          className="w-full flex items-center gap-2 p-3 text-red-400 hover:bg-red-400/10 rounded-xl transition-colors text-sm font-medium disabled:cursor-not-allowed disabled:opacity-70"
+                          className="flex w-full items-center gap-2 rounded-lg p-3 text-sm font-medium text-[#f0beb7] transition-colors hover:bg-[#8d4a40]/12 disabled:cursor-not-allowed disabled:opacity-70"
                         >
-                          <div className="w-8 h-8 rounded-lg bg-red-400/10 flex items-center justify-center">
+                          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#8d4a40]/12">
                             {logoutLoading ? (
                               <span className="h-4 w-4 rounded-full border-2 border-red-300/70 border-t-transparent animate-spin" />
                             ) : (

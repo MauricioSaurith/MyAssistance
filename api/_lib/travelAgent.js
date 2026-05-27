@@ -1,10 +1,8 @@
-import { Groq } from "groq-sdk";
 import { createClient } from "@supabase/supabase-js";
 import { handleAirbnbPriceSearch, handleDuffelSearch } from "./travelSearch.js";
 
-const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
-
-const MODEL_NAME = "llama-3.3-70b-versatile";
+const OPENAI_API_URL = "https://api.openai.com/v1/chat/completions";
+const MODEL_NAME = process.env.OPENAI_MODEL || "gpt-4o-mini";
 const MAX_TOOL_ROUNDS = 4;
 
 const tools = [
@@ -426,7 +424,7 @@ async function executeTool({ toolCall, runtime }) {
   }
 }
 
-function toGroqMessages(systemPrompt, messages) {
+function toOpenAIMessages(systemPrompt, messages) {
   return [
     {
       role: "system",
@@ -434,6 +432,30 @@ function toGroqMessages(systemPrompt, messages) {
     },
     ...messages,
   ];
+}
+
+async function createOpenAIChatCompletion(payload) {
+  if (!process.env.OPENAI_API_KEY) {
+    throw new Error("OPENAI_API_KEY is required to run the travel agent.");
+  }
+
+  const response = await fetch(OPENAI_API_URL, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${process.env.OPENAI_API_KEY}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(payload),
+  });
+
+  const data = await response.json().catch(() => ({}));
+
+  if (!response.ok) {
+    const message = data?.error?.message || `OpenAI request failed with status ${response.status}`;
+    throw new Error(message);
+  }
+
+  return data;
 }
 
 export async function runTravelAgent({ messages, accessToken }) {
@@ -453,10 +475,10 @@ export async function runTravelAgent({ messages, accessToken }) {
     tripSummary: userContext.trips.map(formatTripForPrompt).join("\n"),
   });
 
-  const conversation = toGroqMessages(systemPrompt, messages);
+  const conversation = toOpenAIMessages(systemPrompt, messages);
 
   for (let round = 0; round < MAX_TOOL_ROUNDS; round += 1) {
-    const completion = await groq.chat.completions.create({
+    const completion = await createOpenAIChatCompletion({
       model: MODEL_NAME,
       temperature: 0.2,
       messages: conversation,

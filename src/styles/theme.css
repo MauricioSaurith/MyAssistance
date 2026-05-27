@@ -6,6 +6,18 @@
   --safe-right: env(safe-area-inset-right, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   --safe-left: env(safe-area-inset-left, 0px);
+  --luxury-black: #070604;
+  --luxury-ink: #100d09;
+  --luxury-panel: rgba(24, 20, 15, 0.82);
+  --luxury-panel-strong: rgba(18, 15, 11, 0.94);
+  --luxury-line: rgba(235, 214, 176, 0.18);
+  --luxury-line-strong: rgba(235, 214, 176, 0.32);
+  --luxury-cream: #f4ead8;
+  --luxury-champagne: #dec28b;
+  --luxury-brass: #ad8546;
+  --luxury-muted: #b7a88f;
+  --luxury-olive: #8f9b73;
+  --luxury-burgundy: #8d4a40;
   --background: #ffffff;
   --foreground: oklch(0.145 0 0);
   --card: #ffffff;
@@ -140,19 +152,19 @@
   html {
     font-size: var(--font-size);
     min-height: 100%;
-    background: #020817;
+    background: var(--luxury-black);
   }
 
   body {
     min-height: 100%;
     overscroll-behavior: none;
-    background: #020817;
+    background: var(--luxury-black);
   }
 
   #root {
     min-height: 100vh;
     min-height: 100dvh;
-    background: #020817;
+    background: var(--luxury-black);
   }
 
   h1 {
@@ -223,5 +235,113 @@
     padding-right: var(--safe-right);
     padding-bottom: var(--safe-bottom);
     padding-left: var(--safe-left);
+  }
+
+  .luxury-app-bg {
+    background-color: var(--luxury-black);
+    background-image:
+      linear-gradient(135deg, rgba(244, 234, 216, 0.055), transparent 28%),
+      linear-gradient(225deg, rgba(141, 74, 64, 0.09), transparent 34%),
+      repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.024) 0 1px, transparent 1px 76px),
+      repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.018) 0 1px, transparent 1px 76px);
+  }
+
+  .luxury-panel {
+    border: 1px solid var(--luxury-line);
+    background: var(--luxury-panel);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.36);
+    backdrop-filter: blur(24px);
+  }
+
+  .luxury-panel-strong {
+    border: 1px solid var(--luxury-line);
+    background: var(--luxury-panel-strong);
+    box-shadow: 0 22px 70px rgba(0, 0, 0, 0.42);
+    backdrop-filter: blur(24px);
+  }
+
+  .luxury-hairline {
+    border-color: var(--luxury-line);
+  }
+
+  .luxury-text {
+    color: var(--luxury-cream);
+  }
+
+  .luxury-muted {
+    color: var(--luxury-muted);
+  }
+
+  .luxury-accent {
+    color: var(--luxury-champagne);
+  }
+
+  .luxury-primary-button {
+    border: 1px solid rgba(244, 234, 216, 0.26);
+    background: linear-gradient(135deg, #f0dfbf 0%, #cda76a 52%, #8f6534 100%);
+    color: #100d09;
+    box-shadow: 0 16px 36px rgba(173, 133, 70, 0.26);
+    transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+  }
+
+  .luxury-primary-button:hover {
+    filter: brightness(1.04);
+    box-shadow: 0 18px 42px rgba(222, 194, 139, 0.28);
+  }
+
+  .luxury-primary-button:active {
+    transform: scale(0.98);
+  }
+
+  .luxury-secondary-button {
+    border: 1px solid var(--luxury-line);
+    background: rgba(244, 234, 216, 0.075);
+    color: var(--luxury-cream);
+    transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
+  }
+
+  .luxury-secondary-button:hover {
+    background: rgba(244, 234, 216, 0.12);
+    border-color: var(--luxury-line-strong);
+  }
+
+  .luxury-secondary-button:active {
+    transform: scale(0.98);
+  }
+
+  .luxury-input {
+    border: 1px solid var(--luxury-line);
+    background: rgba(7, 6, 4, 0.58);
+    color: var(--luxury-cream);
+    transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
+  }
+
+  .luxury-input::placeholder {
+    color: rgba(183, 168, 143, 0.72);
+  }
+
+  .luxury-input:focus {
+    border-color: rgba(222, 194, 139, 0.62);
+    box-shadow: 0 0 0 3px rgba(222, 194, 139, 0.14);
+    outline: none;
+  }
+
+  .luxury-scrollbar {
+    scrollbar-color: rgba(222, 194, 139, 0.36) transparent;
+  }
+
+  .luxury-scrollbar::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  .luxury-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .luxury-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(222, 194, 139, 0.24);
+    border: 3px solid transparent;
+    border-radius: 999px;
+    background-clip: content-box;
   }
 }

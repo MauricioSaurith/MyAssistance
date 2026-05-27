@@ -6,7 +6,7 @@
   "scripts": {
     "build": "npm --prefix mcp-server-airbnb install && npm --prefix mcp-server-airbnb run build && vite build",
     "dev": "vite",
-    "dev:api": "node --env-file=.env server.js"
+    "dev:api": "node server.js"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
@@ -52,7 +52,6 @@
     "dotenv": "^17.4.2",
     "embla-carousel-react": "8.6.0",
     "express": "^5.2.1",
-    "groq-sdk": "^1.2.0",
     "@modelcontextprotocol/sdk": "^1.0.1",
     "cheerio": "^1.0.0",
     "node-fetch": "^3.3.2",

@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from "motion/react";
-import { Mail, Lock, UserPlus, LogIn, Loader2, Check } from "lucide-react";
+import { Mail, Lock, UserPlus, LogIn, Loader2, Check, Compass, Sparkles } from "lucide-react";
 import { useEffect, useMemo, useState, type FocusEvent, type FormEvent } from "react";
 import { useLanguage } from "../../contexts/LanguageContext";
 import {
@@ -76,15 +76,14 @@ function isAndroidEmbeddedBrowser() {
 
 function MtaLogo() {
   return (
-    <div className="relative h-[104px] w-[104px] md:h-28 md:w-28" aria-label="MTA">
-      <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-blue-500 via-cyan-400 to-indigo-500 shadow-2xl shadow-cyan-500/30" />
-      <div className="absolute inset-[3px] rounded-[25px] bg-slate-950/95" />
-      <div className="absolute inset-[9px] rounded-[20px] border border-white/15 bg-gradient-to-br from-white/12 to-white/[0.03]" />
+    <div className="relative h-20 w-20 md:h-24 md:w-24" aria-label="MTA">
+      <div className="absolute inset-0 rounded-lg border border-[#ead7b5]/35 bg-[#0d0a07] shadow-2xl shadow-black/50" />
+      <div className="absolute inset-[5px] rounded-md border border-[#ead7b5]/20 bg-gradient-to-br from-[#302416] via-[#14100b] to-[#070604]" />
       <div className="absolute inset-0 flex flex-col items-center justify-center">
-        <span className="text-white text-[30px] font-black leading-none tracking-normal md:text-[34px]">
+        <span className="text-[#f4ead8] text-[24px] font-black leading-none tracking-normal md:text-[28px]">
           MTA
         </span>
-        <span className="mt-1 h-1 w-12 rounded-full bg-cyan-300 shadow-lg shadow-cyan-300/40" />
+        <span className="mt-1 h-px w-10 bg-[#dec28b]" />
       </div>
     </div>
   );
@@ -273,50 +272,98 @@ export function WelcomeScreen({ onStart }: WelcomeScreenProps) {
 
   return (
     <div
-      className="relative flex min-h-screen flex-col overflow-x-hidden overflow-y-auto bg-slate-950"
+      className="luxury-app-bg relative flex min-h-screen flex-col overflow-x-hidden overflow-y-auto"
       style={{
         minHeight: "var(--app-height, 100dvh)",
         paddingTop: "max(1rem, env(safe-area-inset-top))",
         paddingBottom: "max(1rem, env(safe-area-inset-bottom))",
       }}
     >
-      <div className="pointer-events-none absolute inset-0 z-0 bg-gradient-to-br from-slate-950 via-blue-950 to-slate-900" />
-      <div className="absolute top-0 left-0 z-0 h-full w-full bg-[radial-gradient(circle_at_20%_20%,rgba(37,99,235,0.1),transparent_50%)]" />
-      <div className="absolute top-0 left-0 z-0 h-full w-full bg-[radial-gradient(circle_at_80%_80%,rgba(0,163,255,0.1),transparent_50%)]" />
+      <div
+        className="pointer-events-none absolute inset-0 z-0 opacity-[0.055]"
+        style={{
+          backgroundImage:
+            "url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1800')",
+          backgroundPosition: "center",
+          backgroundSize: "cover",
+        }}
+      />
 
-      <main className="relative z-10 flex w-full flex-1 flex-col items-center justify-center px-4 py-6 text-center sm:px-6 sm:py-8">
+      <main className="relative z-10 grid w-full flex-1 items-center gap-8 px-4 py-6 sm:px-6 lg:grid-cols-[minmax(0,1fr)_440px] lg:px-10 xl:px-16">
+        <section className="hidden min-h-[620px] overflow-hidden rounded-lg border border-[#ead7b5]/18 bg-[#120f0b]/60 shadow-2xl shadow-black/45 lg:block">
+          <div className="relative h-full">
+            <img
+              src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1800"
+              alt="Luxury travel lounge"
+              className="h-full w-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-black/72 via-black/28 to-transparent" />
+            <div className="absolute inset-x-0 bottom-0 p-8 xl:p-10">
+              <div className="mb-5 flex w-fit items-center gap-2 border border-[#ead7b5]/24 bg-black/35 px-3 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#dec28b] backdrop-blur-xl">
+                <Compass className="h-4 w-4" />
+                Private travel desk
+              </div>
+              <h1 className="max-w-2xl text-5xl font-semibold leading-tight text-[#f4ead8] xl:text-6xl">
+                My Travel Assistance
+              </h1>
+              <p className="mt-4 max-w-xl text-base leading-7 text-[#e6d8c1]/82">
+                Organiza vuelos, estancias e itinerarios desde una experiencia sobria, rapida y hecha para viajar mejor.
+              </p>
+              <div className="mt-8 grid max-w-xl grid-cols-3 gap-3">
+                {[
+                  ["BOG", "Origen"],
+                  ["AI", "Agente"],
+                  ["24/7", "Viaje"],
+                ].map(([value, label]) => (
+                  <div key={label} className="border border-[#ead7b5]/18 bg-black/34 px-4 py-3 backdrop-blur-xl">
+                    <p className="text-lg font-semibold text-[#f4ead8]">{value}</p>
+                    <p className="text-xs text-[#b7a88f]">{label}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
         <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
-          className="w-full max-w-md"
+          className="mx-auto w-full max-w-md"
         >
-          <div className="mb-6 flex flex-col items-center sm:mb-8">
+          <div className="mb-6 flex flex-col items-center text-center sm:mb-7">
             <div className="mb-5 sm:mb-6">
               <MtaLogo />
             </div>
-            <h1 className="mb-2 text-3xl leading-tight font-extrabold tracking-tight text-white md:text-4xl">
-              My <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Travel Assistance</span>
+            <h1 className="mb-2 text-3xl leading-tight font-semibold text-[#f4ead8] md:text-4xl">
+              My Travel Assistance
             </h1>
-            <p className="text-sm text-gray-400">{t("welcome.subtitle")}</p>
+            <p className="max-w-sm text-sm leading-6 text-[#b7a88f]">{t("welcome.subtitle")}</p>
           </div>
 
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-5 shadow-2xl backdrop-blur-xl md:p-8">
-            <h2 className="mb-6 text-center text-xl font-bold text-white">Continúa tu viaje</h2>
+          <div className="luxury-panel-strong rounded-lg p-5 md:p-7">
+            <div className="mb-6 flex items-center justify-between gap-3">
+              <div>
+                <h2 className="text-left text-xl font-semibold text-[#f4ead8]">Continua tu viaje</h2>
+                <p className="mt-1 text-left text-xs text-[#b7a88f]">Acceso privado para viajeros MTA.</p>
+              </div>
+              <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#ead7b5]/18 bg-[#ead7b5]/8">
+                <Sparkles className="h-5 w-5 text-[#dec28b]" />
+              </div>
+            </div>
 
-            <label className="mb-5 flex cursor-pointer items-center justify-between gap-3 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 text-left transition active:scale-[0.99]">
+            <label className="mb-5 flex cursor-pointer items-center justify-between gap-3 rounded-lg border border-[#ead7b5]/14 bg-[#f4ead8]/[0.045] px-4 py-3 text-left transition active:scale-[0.99]">
               <span>
-                <span className="block text-sm font-semibold text-white">Recordar cuenta</span>
-                <span className="block text-xs text-gray-400">Mantener la sesión abierta en este dispositivo.</span>
+                <span className="block text-sm font-semibold text-[#f4ead8]">Recordar cuenta</span>
+                <span className="block text-xs text-[#b7a88f]">Mantener la sesion abierta en este dispositivo.</span>
               </span>
-              <span className="relative flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-lg border border-white/20 bg-slate-950/60">
+              <span className="relative flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-md border border-[#ead7b5]/24 bg-black/40">
                 <input
                   type="checkbox"
                   checked={rememberAccount}
                   onChange={(event) => setRememberAccount(event.target.checked)}
                   className="peer sr-only"
                 />
-                <span className="absolute inset-0 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-400 opacity-0 transition-opacity peer-checked:opacity-100" />
-                <Check className="relative z-10 h-4 w-4 text-white opacity-0 transition-opacity peer-checked:opacity-100" />
+                <span className="absolute inset-0 rounded-md bg-[#dec28b] opacity-0 transition-opacity peer-checked:opacity-100" />
+                <Check className="relative z-10 h-4 w-4 text-[#100d09] opacity-0 transition-opacity peer-checked:opacity-100" />
               </span>
             </label>
 
@@ -325,14 +372,14 @@ export function WelcomeScreen({ onStart }: WelcomeScreenProps) {
                 type="button"
                 onClick={handleGoogleAuth}
                 disabled={googleLoading || loading}
-                className="flex min-h-12 w-full items-center justify-center gap-3 rounded-xl border border-white/15 bg-white font-semibold text-slate-900 transition-all hover:bg-slate-100 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-70"
+                className="flex min-h-12 w-full items-center justify-center gap-3 rounded-lg border border-[#ead7b5]/24 bg-[#f4ead8] font-semibold text-[#100d09] transition-all hover:bg-white active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-70"
               >
                 {googleLoading ? <Loader2 className="h-5 w-5 animate-spin text-slate-700" /> : <GoogleIcon />}
                 <span>Continuar con Google</span>
               </button>
 
               {showAndroidBrowserHint && (
-                <p className="mt-3 rounded-lg border border-amber-400/20 bg-amber-400/10 p-3 text-left text-xs text-amber-100">
+                <p className="mt-3 rounded-lg border border-[#dec28b]/25 bg-[#dec28b]/10 p-3 text-left text-xs text-[#f4ead8]">
                   En algunos Android, Google bloquea el login dentro de navegadores embebidos o WebView.
                   Si no abre o vuelve sin iniciar sesion, abre esta pagina directamente en Chrome.
                 </p>
@@ -340,21 +387,21 @@ export function WelcomeScreen({ onStart }: WelcomeScreenProps) {
             </div>
 
             <div className="mb-6 flex items-center gap-3">
-              <div className="h-px flex-1 bg-white/10" />
-              <span className="text-xs text-gray-400">O con email</span>
-              <div className="h-px flex-1 bg-white/10" />
+              <div className="h-px flex-1 bg-[#ead7b5]/12" />
+              <span className="text-xs text-[#b7a88f]">O con email</span>
+              <div className="h-px flex-1 bg-[#ead7b5]/12" />
             </div>
 
             <form onSubmit={handleAuth} className="space-y-4">
               <div className="mb-4 text-left">
-                <h3 className="mb-3 flex items-center gap-2 text-sm font-semibold text-white">
-                  {isLogin ? <LogIn className="h-4 w-4 text-blue-400" /> : <UserPlus className="h-4 w-4 text-cyan-400" />}
-                  {isLogin ? "Iniciar Sesión" : "Crear Cuenta"}
+                <h3 className="mb-3 flex items-center gap-2 text-sm font-semibold text-[#f4ead8]">
+                  {isLogin ? <LogIn className="h-4 w-4 text-[#dec28b]" /> : <UserPlus className="h-4 w-4 text-[#dec28b]" />}
+                  {isLogin ? "Iniciar sesion" : "Crear cuenta"}
                 </h3>
               </div>
 
               <div className="group relative">
-                <Mail className="absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-gray-500 transition-colors group-focus-within:text-blue-400" />
+                <Mail className="absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-[#8f8069] transition-colors group-focus-within:text-[#dec28b]" />
                 <input
                   required
                   type="email"
@@ -368,12 +415,12 @@ export function WelcomeScreen({ onStart }: WelcomeScreenProps) {
                   spellCheck={false}
                   inputMode="email"
                   enterKeyHint="next"
-                  className="w-full rounded-xl border border-white/10 bg-slate-900/50 py-3.5 pl-12 pr-4 text-white placeholder-gray-500 transition-all focus:outline-none focus:ring-2 focus:ring-blue-500/50"
+                  className="luxury-input w-full rounded-lg py-3.5 pl-12 pr-4"
                 />
               </div>
 
               <div className="group relative">
-                <Lock className="absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-gray-500 transition-colors group-focus-within:text-blue-400" />
+                <Lock className="absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-[#8f8069] transition-colors group-focus-within:text-[#dec28b]" />
                 <input
                   required
                   type="password"
@@ -386,7 +433,7 @@ export function WelcomeScreen({ onStart }: WelcomeScreenProps) {
                   autoCorrect="off"
                   spellCheck={false}
                   enterKeyHint="go"
-                  className="w-full rounded-xl border border-white/10 bg-slate-900/50 py-3.5 pl-12 pr-4 text-white placeholder-gray-500 transition-all focus:outline-none focus:ring-2 focus:ring-blue-500/50"
+                  className="luxury-input w-full rounded-lg py-3.5 pl-12 pr-4"
                 />
               </div>
 
@@ -396,7 +443,7 @@ export function WelcomeScreen({ onStart }: WelcomeScreenProps) {
                     initial={{ opacity: 0, height: 0 }}
                     animate={{ opacity: 1, height: "auto" }}
                     exit={{ opacity: 0, height: 0 }}
-                    className="rounded-lg bg-emerald-400/10 p-3 text-left text-xs font-medium text-emerald-200"
+                    className="rounded-lg border border-[#8f9b73]/25 bg-[#8f9b73]/12 p-3 text-left text-xs font-medium text-[#dfe8c8]"
                   >
                     {notice}
                   </motion.p>
@@ -407,7 +454,7 @@ export function WelcomeScreen({ onStart }: WelcomeScreenProps) {
                     initial={{ opacity: 0, height: 0 }}
                     animate={{ opacity: 1, height: "auto" }}
                     exit={{ opacity: 0, height: 0 }}
-                    className="rounded-lg bg-red-400/10 p-3 text-left text-xs font-medium text-red-400"
+                    className="rounded-lg border border-[#8d4a40]/35 bg-[#8d4a40]/15 p-3 text-left text-xs font-medium text-[#f0beb7]"
                   >
                     {error}
                   </motion.p>
@@ -417,15 +464,15 @@ export function WelcomeScreen({ onStart }: WelcomeScreenProps) {
               <button
                 type="submit"
                 disabled={loading || googleLoading || !email.trim() || !password}
-                className="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-500 via-cyan-500 to-indigo-500 py-4 text-lg font-bold text-white shadow-xl shadow-blue-500/20 transition-all hover:scale-[1.02] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60"
+                className="luxury-primary-button flex w-full items-center justify-center gap-2 rounded-lg py-4 text-base font-bold disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {loading ? <Loader2 className="h-6 w-6 animate-spin" /> : primaryActionLabel}
               </button>
             </form>
 
-            <div className="mt-8 flex flex-col gap-4 border-t border-white/5 pt-6 text-sm">
-              <p className="text-gray-500">
-                {isLogin ? "¿No tienes cuenta?" : "¿Ya eres viajero?"}
+            <div className="mt-8 flex flex-col gap-4 border-t border-[#ead7b5]/10 pt-6 text-sm">
+              <p className="text-[#b7a88f]">
+                {isLogin ? "No tienes cuenta?" : "Ya eres viajero?"}
                 <button
                   type="button"
                   onClick={() => {
@@ -433,9 +480,9 @@ export function WelcomeScreen({ onStart }: WelcomeScreenProps) {
                     setError("");
                     setNotice("");
                   }}
-                  className="ml-2 font-bold text-blue-400 hover:underline"
+                  className="ml-2 font-bold text-[#dec28b] hover:underline"
                 >
-                  {isLogin ? "Regístrate aquí" : "Inicia sesión"}
+                  {isLogin ? "Registrate aqui" : "Inicia sesion"}
                 </button>
               </p>
             </div>

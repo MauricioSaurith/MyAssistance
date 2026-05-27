@@ -19,36 +19,34 @@ export function ChatMessage({ type, content, card }: ChatMessageProps) {
     >
       {/* Avatar */}
       <div
-        className={`flex-shrink-0 w-10 h-10 rounded-full flex items-center justify-center relative ${
+        className={`relative flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-lg border md:h-10 md:w-10 ${
           isUser
-            ? "bg-gradient-to-br from-purple-500 to-pink-500"
-            : "bg-gradient-to-br from-blue-500 via-cyan-500 to-blue-600"
+            ? "border-[#ead7b5]/20 bg-[#ead7b5]/12"
+            : "border-[#ead7b5]/28 bg-[#15100a]"
         }`}
       >
         {isUser ? (
-          <User className="w-5 h-5 text-white" />
+          <User className="h-5 w-5 text-[#f4ead8]" />
         ) : (
-          <Bot className="w-5 h-5 text-white" />
+          <Bot className="h-5 w-5 text-[#dec28b]" />
         )}
-        {/* Glow effect */}
-        <div className={`absolute -inset-1 rounded-full blur-md opacity-50 ${
-          isUser ? "bg-purple-500" : "bg-blue-500"
-        }`} />
       </div>
 
       {/* Message */}
-      <div className={`flex-1 max-w-[75%] ${isUser ? "flex justify-end" : ""}`}>
+      <div className={`max-w-[86%] flex-1 sm:max-w-[78%] ${isUser ? "flex justify-end" : ""}`}>
         <div className="space-y-3">
           <motion.div
             initial={{ scale: 0.95 }}
             animate={{ scale: 1 }}
-            className={`rounded-2xl p-4 relative ${
+            className={`relative rounded-lg p-4 ${
               isUser
-                ? "bg-gradient-to-br from-purple-500 to-pink-500 text-white shadow-lg shadow-purple-500/30"
-                : "bg-white/10 backdrop-blur-xl border border-white/20 text-white shadow-lg"
+                ? "luxury-primary-button"
+                : "luxury-panel text-[#f4ead8]"
             }`}
           >
-            <p className="text-sm leading-relaxed">{content}</p>
+            <p className={`text-sm leading-relaxed ${isUser ? "text-[#100d09]" : "text-[#f4ead8]"}`}>
+              {content}
+            </p>
           </motion.div>
 
           {/* Optional card content */}

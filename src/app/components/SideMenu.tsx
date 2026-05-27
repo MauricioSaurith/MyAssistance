@@ -41,12 +41,12 @@ export function SideMenu({ isOpen, onClose }: SideMenuProps) {
     t('menu.user');
 
   const menuItems = [
-    { icon: User, label: t('menu.profile'), path: "/profile", color: "from-blue-500 to-blue-600" },
-    { icon: Calendar, label: t('menu.calendar'), path: "/calendar", color: "from-cyan-500 to-cyan-600" },
-    { icon: Map, label: t('menu.itineraries'), path: "/itineraries", color: "from-emerald-500 to-teal-600" },
-    { icon: Camera, label: t('menu.community'), path: "/community", color: "from-indigo-500 to-indigo-600" },
-    { icon: Heart, label: t('menu.favorites'), path: "/favorites", color: "from-cyan-600 to-cyan-700" },
-    { icon: Settings, label: t('menu.settings'), path: "/settings", color: "from-slate-500 to-slate-600" },
+    { icon: User, label: t('menu.profile'), path: "/profile", color: "from-[#dec28b] to-[#ad8546]" },
+    { icon: Calendar, label: t('menu.calendar'), path: "/calendar", color: "from-[#8f9b73] to-[#5f6a48]" },
+    { icon: Map, label: t('menu.itineraries'), path: "/itineraries", color: "from-[#d7b98f] to-[#8b6b43]" },
+    { icon: Camera, label: t('menu.community'), path: "/community", color: "from-[#8d4a40] to-[#5e2f2a]" },
+    { icon: Heart, label: t('menu.favorites'), path: "/favorites", color: "from-[#c58f6a] to-[#8d4a40]" },
+    { icon: Settings, label: t('menu.settings'), path: "/settings", color: "from-[#7f7361] to-[#3b342b]" },
   ];
 
   const handleNavigation = (path: string) => {
@@ -64,7 +64,7 @@ export function SideMenu({ isOpen, onClose }: SideMenuProps) {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={onClose}
-            className={`fixed inset-0 bg-black/50 z-40 ${!isMobile ? 'backdrop-blur-sm' : ''}`}
+            className={`fixed inset-0 z-40 bg-black/62 ${!isMobile ? 'backdrop-blur-sm' : ''}`}
           />
 
           {/* Menu - Optimized slider */}
@@ -82,46 +82,40 @@ export function SideMenu({ isOpen, onClose }: SideMenuProps) {
             }}
           >
             {/* Background container */}
-            <div className="h-full bg-slate-900 border-r border-white/5 flex flex-col">
+            <div className="luxury-panel-strong flex h-full flex-col border-r border-[#ead7b5]/12">
 
-              {/* Simplified background for mobile performance */}
-              {!isMobile && (
-                <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-20">
-                  <div className="absolute top-1/4 left-1/4 w-48 h-48 bg-blue-600 rounded-full blur-[80px]" />
-                  <div className="absolute bottom-1/4 right-1/4 w-48 h-48 bg-cyan-600 rounded-full blur-[80px]" />
-                </div>
-              )}
+              <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(244,234,216,0.045),transparent_45%,rgba(141,74,64,0.06))]" />
 
               {/* Content wrapper */}
               <div className="relative h-full flex flex-col z-10">
                 {/* Header */}
-                <div className="p-5 md:p-6 border-b border-white/5">
+                <div className="border-b border-[#ead7b5]/10 p-5 md:p-6">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 md:w-12 md:h-12 rounded-full bg-slate-800 flex items-center justify-center border border-white/10 shadow-lg shadow-blue-500/10">
+                      <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#ead7b5]/18 bg-[#15100a] shadow-lg shadow-black/30 md:h-12 md:w-12">
                         {getUserAvatarUrl() ? (
                           <img
                             src={getUserAvatarUrl()}
                             alt={getUserName()}
-                            className="w-full h-full rounded-full object-cover"
+                            className="h-full w-full rounded-lg object-cover"
                           />
                         ) : (
-                          <span className="text-white text-sm md:text-base font-bold">{getUserInitial()}</span>
+                          <span className="text-sm font-bold text-[#f4ead8] md:text-base">{getUserInitial()}</span>
                         )}
                       </div>
                       <div>
-                        <h3 className="font-bold text-white text-sm md:text-base">
+                        <h3 className="text-sm font-bold text-[#f4ead8] md:text-base">
                           {getUserName()}
                         </h3>
-                        <p className="text-[10px] md:text-xs text-gray-500">{user?.email || "@traveler"}</p>
+                        <p className="text-[10px] text-[#8f8069] md:text-xs">{user?.email || "@traveler"}</p>
                       </div>
                     </div>
                     <button
                       onClick={onClose}
-                      className="p-2 hover:bg-white/5 active:scale-90 rounded-lg transition-all"
+                      className="rounded-lg p-2 transition-all hover:bg-[#f4ead8]/8 active:scale-90"
                       aria-label="Cerrar"
                     >
-                      <X className="w-5 h-5 text-gray-400" />
+                      <X className="h-5 w-5 text-[#b7a88f]" />
                     </button>
                   </div>
 
@@ -132,43 +126,43 @@ export function SideMenu({ isOpen, onClose }: SideMenuProps) {
                       { val: "0", label: t('menu.stats.planes') },
                       { val: "0", label: t('menu.stats.logros') }
                     ].map((stat) => (
-                      <div key={stat.label} className="bg-white/5 rounded-lg p-2 text-center border border-white/5">
-                        <p className="text-sm font-bold text-white">{stat.val}</p>
-                        <p className="text-[10px] text-gray-500">{stat.label}</p>
+                      <div key={stat.label} className="rounded-lg border border-[#ead7b5]/10 bg-[#f4ead8]/5 p-2 text-center">
+                        <p className="text-sm font-bold text-[#f4ead8]">{stat.val}</p>
+                        <p className="text-[10px] text-[#8f8069]">{stat.label}</p>
                       </div>
                     ))}
                   </div>
                 </div>
 
                 {/* Menu Items - Optimized transitions */}
-                <nav className="flex-1 p-3 md:p-4 overflow-y-auto custom-scrollbar no-scrollbar">
+                <nav className="luxury-scrollbar flex-1 overflow-y-auto p-3 md:p-4">
                   {menuItems.map((item, index) => {
                     const Icon = item.icon;
                     return (
                       <button
                         key={item.path}
                         onClick={() => handleNavigation(item.path)}
-                        className="w-full h-12 md:h-14 flex items-center gap-4 px-3 rounded-xl hover:bg-white/5 active:bg-white/10 transition-colors group mb-1.5"
+                        className="group mb-1.5 flex h-12 w-full items-center gap-4 rounded-lg px-3 transition-colors hover:bg-[#f4ead8]/7 active:bg-[#f4ead8]/10 md:h-14"
                       >
-                        <div className={`w-8 h-8 md:w-10 md:h-10 rounded-lg bg-gradient-to-br ${item.color} flex items-center justify-center opacity-90 group-hover:opacity-100 transition-opacity shadow-lg`}>
-                          <Icon className="w-4 h-4 md:w-5 md:h-5 text-white" />
+                        <div className={`flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br ${item.color} opacity-90 shadow-lg transition-opacity group-hover:opacity-100 md:h-10 md:w-10`}>
+                          <Icon className="h-4 w-4 text-[#100d09] md:h-5 md:w-5" />
                         </div>
-                        <span className="font-medium text-white/80 group-hover:text-white transition-colors text-sm md:text-base">{item.label}</span>
+                        <span className="text-sm font-medium text-[#e6d8c1]/82 transition-colors group-hover:text-[#f4ead8] md:text-base">{item.label}</span>
                       </button>
                     );
                   })}
                 </nav>
 
                 {/* Footer - Static Premium Card on Mobile */}
-                <div className="p-4 md:p-5 border-t border-white/5">
-                  <div className="relative overflow-hidden bg-gradient-to-r from-blue-500 to-cyan-600 rounded-xl p-4 cursor-pointer active:scale-95 transition-transform">
+                <div className="border-t border-[#ead7b5]/10 p-4 md:p-5">
+                  <div className="luxury-primary-button relative cursor-pointer overflow-hidden rounded-lg p-4 transition-transform active:scale-95">
                     <div className="relative flex items-center gap-3">
-                      <div className="w-8 h-8 rounded-lg bg-white/20 backdrop-blur-md flex items-center justify-center">
-                        <Sparkles className="w-4 h-4 text-white" />
+                      <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-black/14 backdrop-blur-md">
+                        <Sparkles className="h-4 w-4 text-[#100d09]" />
                       </div>
                       <div>
-                        <p className="font-bold text-white text-xs md:text-sm">{t('menu.premium')}</p>
-                        <p className="text-[10px] text-white/70">{t('menu.premiumFull')}</p>
+                        <p className="text-xs font-bold text-[#100d09] md:text-sm">{t('menu.premium')}</p>
+                        <p className="text-[10px] text-[#100d09]/70">{t('menu.premiumFull')}</p>
                       </div>
                     </div>
                   </div>

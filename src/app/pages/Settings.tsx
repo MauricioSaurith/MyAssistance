@@ -114,7 +114,7 @@ export function Settings() {
   ];
 
   return (
-    <div className="min-h-screen min-h-[100dvh] w-full bg-slate-950 text-white overflow-x-hidden">
+    <div className="luxury-app-bg min-h-screen min-h-[100dvh] w-full overflow-x-hidden text-white">
       {/* Background decoration */}
       <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-600/10 rounded-full blur-[120px]" />

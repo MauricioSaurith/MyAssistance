@@ -137,7 +137,7 @@ export function Favorites() {
   };
 
   return (
-    <div className="min-h-screen min-h-[100dvh] w-full overflow-x-hidden bg-gradient-to-br from-purple-50 via-pink-50 to-blue-50">
+    <div className="luxury-app-bg min-h-screen min-h-[100dvh] w-full overflow-x-hidden">
       {/* Header */}
       <div
         className="sticky top-0 z-30 bg-white/80 backdrop-blur-xl border-b border-white/20 shadow-sm"

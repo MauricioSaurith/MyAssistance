@@ -74,8 +74,8 @@ export function AIChat() {
     {
       type: "ai",
       content: lang === 'es'
-        ? "✨ Hola, soy tu asistente personal de viajes. ¿A dónde te gustaría viajar?"
-        : "✨ Hi, I'm your personal travel assistant. Where would you like to travel?",
+        ? "Hola, soy tu asistente personal de viajes. A donde te gustaria viajar?"
+        : "Hi, I'm your personal travel assistant. Where would you like to travel?",
     },
   ]);
   const [savingProposal, setSavingProposal] = useState(false);
@@ -90,6 +90,12 @@ export function AIChat() {
     lang === "es"
       ? "Viajar al Eje Cafetero"
       : "Travel to the Coffee Region",
+    lang === "es"
+      ? "Buscar vuelos a Cartagena del 12 al 16 de julio"
+      : "Find flights to Cartagena from July 12 to 16",
+    lang === "es"
+      ? "Ver mis viajes planeados"
+      : "Show my planned trips",
   ];
 
   const buildInstantFrontendReply = (rawInput: string): ChatMessageItem | null => {
@@ -237,9 +243,9 @@ export function AIChat() {
     };
 
     return (
-      <div className="bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl p-4 text-white space-y-4">
+      <div className="luxury-panel space-y-4 rounded-lg p-4 text-[#f4ead8]">
         <div>
-          <h4 className="font-semibold text-sm uppercase tracking-wide text-cyan-300">
+          <h4 className="text-sm font-semibold uppercase tracking-wide text-[#dec28b]">
             Fechas para Eje Cafetero
           </h4>
           <p className="text-xs text-gray-300 mt-1">
@@ -254,7 +260,7 @@ export function AIChat() {
               min={today}
               value={startDate}
               onChange={(event) => setStartDate(event.target.value)}
-              className="w-full rounded-lg border border-white/20 bg-white/10 px-3 py-2 text-sm text-white outline-none focus:ring-2 focus:ring-cyan-300"
+              className="luxury-input w-full rounded-lg px-3 py-2 text-sm"
             />
           </label>
           <label className="space-y-1">
@@ -264,14 +270,14 @@ export function AIChat() {
               min={startDate || today}
               value={endDate}
               onChange={(event) => setEndDate(event.target.value)}
-              className="w-full rounded-lg border border-white/20 bg-white/10 px-3 py-2 text-sm text-white outline-none focus:ring-2 focus:ring-cyan-300"
+              className="luxury-input w-full rounded-lg px-3 py-2 text-sm"
             />
           </label>
         </div>
         {error && <p className="text-xs text-red-200">{error}</p>}
         <button
           onClick={handleConfirm}
-          className="w-full bg-gradient-to-r from-blue-500 via-cyan-500 to-indigo-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:shadow-lg transition-shadow"
+          className="luxury-primary-button w-full rounded-lg px-4 py-2.5 text-sm font-semibold"
         >
           Buscar vuelos para estas fechas
         </button>
@@ -313,7 +319,7 @@ export function AIChat() {
                     }))
                   }
                 />
-                <div className="bg-white/10 rounded-xl border border-white/20 p-3 text-xs text-gray-200 space-y-2">
+                <div className="space-y-2 rounded-lg border border-[#ead7b5]/12 bg-[#f4ead8]/7 p-3 text-xs text-[#e6d8c1]">
                   <p>Check-in: {request.startDate}</p>
                   <p>Check-out: {request.endDate}</p>
                   <button
@@ -323,13 +329,13 @@ export function AIChat() {
                         [expansionKey]: !prev[expansionKey],
                       }))
                     }
-                    className="text-cyan-200 font-semibold hover:text-cyan-100 transition-colors"
+                    className="font-semibold text-[#dec28b] transition-colors hover:text-[#f4ead8]"
                   >
                     {expanded ? "Ver menos" : "Ver más"}
                   </button>
                   {expanded && (
-                    <div className="pt-2 border-t border-white/10 space-y-1">
-                      <p className="font-semibold text-cyan-100">Incluye:</p>
+                    <div className="space-y-1 border-t border-[#ead7b5]/10 pt-2">
+                      <p className="font-semibold text-[#f4ead8]">Incluye:</p>
                       {option.highlights.map((item) => (
                         <p key={item}>• {item}</p>
                       ))}
@@ -341,7 +347,7 @@ export function AIChat() {
                 <button
                   onClick={() => saveHotelOptionForTrip(request, option)}
                   disabled={savingHotel}
-                  className="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:shadow-lg transition-shadow disabled:opacity-60 disabled:cursor-not-allowed"
+                  className="luxury-primary-button w-full rounded-lg px-4 py-2.5 text-sm font-semibold disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {savingHotel ? "Guardando hotel..." : `Seleccionar ${option.name}`}
                 </button>
@@ -369,7 +375,7 @@ export function AIChat() {
         card: (
           <button
             onClick={() => navigate("/itineraries")}
-            className="w-full md:w-auto bg-gradient-to-r from-blue-500 via-cyan-500 to-indigo-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:shadow-lg transition-shadow"
+            className="luxury-primary-button w-full rounded-lg px-4 py-2.5 text-sm font-semibold md:w-auto"
           >
             Ver itinerario actualizado
           </button>
@@ -403,7 +409,7 @@ export function AIChat() {
         card: (
           <button
             onClick={() => navigate("/itineraries")}
-            className="w-full md:w-auto bg-gradient-to-r from-purple-500 to-pink-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:shadow-lg transition-shadow"
+            className="luxury-primary-button w-full rounded-lg px-4 py-2.5 text-sm font-semibold md:w-auto"
           >
             Ver itinerario actualizado
           </button>
@@ -416,17 +422,17 @@ export function AIChat() {
   const buildFlightChangeCard = (request: ChatChangeRequest) => (
     <div className="space-y-4">
       {buildEjeCafeteroFlightAlternatives(request.startDate, request.endDate).map((option) => (
-        <div key={option.label} className="bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl p-4 text-white space-y-3">
+        <div key={option.label} className="luxury-panel space-y-3 rounded-lg p-4 text-[#f4ead8]">
           <div className="flex items-center justify-between gap-3">
-            <h4 className="font-semibold text-sm uppercase tracking-wide text-cyan-300">{option.label}</h4>
+            <h4 className="text-sm font-semibold uppercase tracking-wide text-[#dec28b]">{option.label}</h4>
             <span className="text-xs text-gray-300">{option.budget}</span>
           </div>
           {option.flights.map((flight) => (
-            <div key={`${option.label}-${flight.date}-${flight.route}`} className="rounded-xl bg-white/10 p-3 flex items-start gap-3">
-              <Plane className="w-4 h-4 mt-0.5 text-cyan-300" />
+            <div key={`${option.label}-${flight.date}-${flight.route}`} className="flex items-start gap-3 rounded-lg border border-[#ead7b5]/10 bg-black/20 p-3">
+              <Plane className="mt-0.5 h-4 w-4 text-[#dec28b]" />
               <div>
                 <p className="text-sm font-medium">{flight.route}</p>
-                <p className="text-xs text-gray-300">
+                <p className="text-xs text-[#b7a88f]">
                   {flight.date} • {flight.airline} • {flight.time} • {flight.price}
                 </p>
               </div>
@@ -434,7 +440,7 @@ export function AIChat() {
           ))}
           <button
             onClick={() => saveFlightAlternativeForTrip(request, option)}
-            className="w-full bg-gradient-to-r from-blue-500 via-cyan-500 to-indigo-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:shadow-lg transition-shadow"
+            className="luxury-primary-button w-full rounded-lg px-4 py-2.5 text-sm font-semibold"
           >
             Usar estos vuelos
           </button>
@@ -454,17 +460,17 @@ export function AIChat() {
         card: (
           <div className="space-y-4">
             {options.map((option) => (
-              <div key={option.label} className="bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl p-4 text-white space-y-3">
+              <div key={option.label} className="luxury-panel space-y-3 rounded-lg p-4 text-[#f4ead8]">
                 <div className="flex items-center justify-between gap-3">
-                  <h4 className="font-semibold text-sm uppercase tracking-wide text-cyan-300">{option.label}</h4>
+                  <h4 className="text-sm font-semibold uppercase tracking-wide text-[#dec28b]">{option.label}</h4>
                   <span className="text-xs text-gray-300">{option.budget}</span>
                 </div>
                 {option.flights.map((flight) => (
-                  <div key={`${option.label}-${flight.date}-${flight.route}`} className="rounded-xl bg-white/10 p-3 flex items-start gap-3">
-                    <Plane className="w-4 h-4 mt-0.5 text-cyan-300" />
+                  <div key={`${option.label}-${flight.date}-${flight.route}`} className="flex items-start gap-3 rounded-lg border border-[#ead7b5]/10 bg-black/20 p-3">
+                    <Plane className="mt-0.5 h-4 w-4 text-[#dec28b]" />
                     <div>
                       <p className="text-sm font-medium">{flight.route}</p>
-                      <p className="text-xs text-gray-300">
+                      <p className="text-xs text-[#b7a88f]">
                         {flight.date} • {flight.airline} • {flight.time} • {flight.price}
                       </p>
                     </div>
@@ -482,7 +488,7 @@ export function AIChat() {
                     })
                   }
                   disabled={savingProposal}
-                  className="w-full bg-gradient-to-r from-blue-500 via-cyan-500 to-indigo-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:shadow-lg transition-shadow disabled:opacity-60 disabled:cursor-not-allowed"
+                  className="luxury-primary-button w-full rounded-lg px-4 py-2.5 text-sm font-semibold disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {savingProposal ? "Guardando..." : "Aceptar estos vuelos"}
                 </button>
@@ -622,7 +628,7 @@ export function AIChat() {
           <div className="space-y-3">
             <button
               onClick={() => navigate("/calendar")}
-              className="w-full md:w-auto bg-gradient-to-r from-blue-500 via-cyan-500 to-indigo-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:shadow-lg transition-shadow"
+              className="luxury-primary-button w-full rounded-lg px-4 py-2.5 text-sm font-semibold md:w-auto"
             >
               Ver Calendario
             </button>
@@ -637,13 +643,13 @@ export function AIChat() {
                     endDate: payload.endDate,
                   })
                 }
-                className="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:shadow-lg transition-shadow"
+                className="luxury-primary-button rounded-lg px-4 py-2.5 text-sm font-semibold"
               >
                 Sí, agendar hotel
               </button>
               <button
                 onClick={() => declineHotelsForNow(`decline-hotels:${insertedTrip.id}`)}
-                className="bg-white/10 border border-white/20 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-white/15 transition-colors"
+                className="luxury-secondary-button rounded-lg px-4 py-2.5 text-sm font-semibold"
               >
                 No, por ahora
               </button>
@@ -760,7 +766,7 @@ export function AIChat() {
         card: (
           <button
             onClick={() => navigate("/calendar")}
-            className="w-full md:w-auto bg-gradient-to-r from-blue-500 via-cyan-500 to-indigo-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:shadow-lg transition-shadow"
+            className="luxury-primary-button w-full rounded-lg px-4 py-2.5 text-sm font-semibold md:w-auto"
           >
             Ver Calendario
           </button>
@@ -775,19 +781,19 @@ export function AIChat() {
   const buildAgentFlightCards = (offers: AgentFlightOffer[]) => (
     <div className="space-y-4">
       {offers.map((offer, index) => (
-        <div key={offer.id} className="bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl p-4 text-white space-y-3">
+        <div key={offer.id} className="luxury-panel space-y-3 rounded-lg p-4 text-[#f4ead8]">
           <div className="flex items-center justify-between gap-3">
-            <h4 className="font-semibold text-sm uppercase tracking-wide text-cyan-300">
+            <h4 className="text-sm font-semibold uppercase tracking-wide text-[#dec28b]">
               {offer.owner || `Opcion ${index + 1}`}
             </h4>
-            <span className="text-xs text-gray-300">{offer.budget}</span>
+            <span className="text-xs text-[#b7a88f]">{offer.budget}</span>
           </div>
           {offer.flights.map((flight) => (
-            <div key={`${offer.id}-${flight.date}-${flight.route}-${flight.time}`} className="rounded-xl bg-white/10 p-3 flex items-start gap-3">
-              <Plane className="w-4 h-4 mt-0.5 text-cyan-300" />
+            <div key={`${offer.id}-${flight.date}-${flight.route}-${flight.time}`} className="flex items-start gap-3 rounded-lg border border-[#ead7b5]/10 bg-black/20 p-3">
+              <Plane className="mt-0.5 h-4 w-4 text-[#dec28b]" />
               <div>
                 <p className="text-sm font-medium">{flight.route}</p>
-                <p className="text-xs text-gray-300">
+                <p className="text-xs text-[#b7a88f]">
                   {flight.date} • {flight.airline} • {flight.time} • {flight.price}
                 </p>
               </div>
@@ -796,7 +802,7 @@ export function AIChat() {
           <button
             onClick={() => saveProposalToItineraries(offer.details)}
             disabled={savingProposal}
-            className="w-full bg-gradient-to-r from-blue-500 via-cyan-500 to-indigo-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:shadow-lg transition-shadow disabled:opacity-60 disabled:cursor-not-allowed"
+            className="luxury-primary-button w-full rounded-lg px-4 py-2.5 text-sm font-semibold disabled:cursor-not-allowed disabled:opacity-60"
           >
             {savingProposal ? "Guardando..." : "Guardar esta opcion"}
           </button>
@@ -817,7 +823,7 @@ export function AIChat() {
             image={hotel.image}
             amenities={hotel.amenities}
           />
-          <div className="bg-white/10 rounded-xl border border-white/20 p-3 text-xs text-gray-200 space-y-1">
+          <div className="space-y-1 rounded-lg border border-[#ead7b5]/12 bg-[#f4ead8]/7 p-3 text-xs text-[#e6d8c1]">
             {hotel.checkIn && hotel.checkOut && <p>Estadia: {hotel.checkIn} al {hotel.checkOut}</p>}
             {hotel.highlights.map((item) => (
               <p key={item}>• {item}</p>
@@ -828,7 +834,7 @@ export function AIChat() {
               href={hotel.link}
               target="_blank"
               rel="noreferrer"
-              className="block w-full text-center bg-gradient-to-r from-purple-500 to-pink-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:shadow-lg transition-shadow"
+              className="luxury-primary-button block w-full rounded-lg px-4 py-2.5 text-center text-sm font-semibold"
             >
               Ver alojamiento
             </a>
@@ -853,13 +859,13 @@ export function AIChat() {
           <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
             <button
               onClick={() => navigate("/calendar")}
-              className="w-full bg-gradient-to-r from-blue-500 via-cyan-500 to-indigo-500 px-4 py-2.5 text-sm font-medium text-white transition-shadow hover:shadow-lg rounded-lg"
+              className="luxury-primary-button w-full rounded-lg px-4 py-2.5 text-sm font-semibold"
             >
               Ver calendario
             </button>
             <button
               onClick={() => navigate("/itineraries")}
-              className="w-full rounded-lg border border-white/20 bg-white/10 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-white/15"
+              className="luxury-secondary-button w-full rounded-lg px-4 py-2.5 text-sm font-semibold"
             >
               Ver itinerarios
             </button>
@@ -914,13 +920,13 @@ export function AIChat() {
                 endDate: lastTripDetails.flights[lastTripDetails.flights.length - 1]?.date ?? "",
               })
             }
-            className="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:shadow-lg transition-shadow"
+            className="luxury-primary-button rounded-lg px-4 py-2.5 text-sm font-semibold"
           >
             Sí, agendar hotel
           </button>
           <button
             onClick={() => declineHotelsForNow(`decline-hotels:${lastTripId}`)}
-            className="bg-white/10 border border-white/20 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-white/15 transition-colors"
+            className="luxury-secondary-button rounded-lg px-4 py-2.5 text-sm font-semibold"
           >
             No, por ahora
           </button>
@@ -954,7 +960,7 @@ export function AIChat() {
             ]);
           });
         }}
-        className="w-full md:w-auto bg-gradient-to-r from-blue-500 via-cyan-500 to-indigo-500 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:shadow-lg transition-shadow"
+        className="luxury-primary-button w-full rounded-lg px-4 py-2.5 text-sm font-semibold md:w-auto"
       >
         Agendar viaje al Eje Cafetero
       </button>
@@ -962,8 +968,8 @@ export function AIChat() {
     return aiResponse;
   };
 
-  const handleSend = async () => {
-    const trimmedInput = input.trim();
+  const handleSend = async (overrideInput?: string) => {
+    const trimmedInput = (overrideInput ?? input).trim();
     if (!trimmedInput || sendingMessage) return;
 
     const userMessage = { type: "user", content: trimmedInput };
@@ -1012,8 +1018,7 @@ export function AIChat() {
   };
 
   const handleSuggestionClick = (suggestion: string) => {
-    setInput(suggestion);
-    setTimeout(() => handleSend(), 100);
+    void handleSend(suggestion);
   };
 
   const scrollComposerIntoView = () => {
@@ -1047,18 +1052,19 @@ export function AIChat() {
   return (
     <div className="flex h-full min-h-0 flex-col">
       {/* Chat Header - Smaller on mobile */}
-      <div className="flex-shrink-0 px-4 md:px-6 py-3 md:py-4 border-b border-white/10 bg-slate-900/40 backdrop-blur-xl">
+      <div className="flex-shrink-0 border-b border-[#ead7b5]/10 bg-[#090705]/60 px-4 py-3 backdrop-blur-xl md:px-6 md:py-4">
         <div className="flex items-center gap-2 md:gap-3">
           <motion.div
-            animate={{ rotate: [0, 360] }}
-            transition={{ duration: 12, repeat: Infinity, ease: "linear" }}
-            className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-gradient-to-br from-blue-500 via-cyan-500 to-indigo-500 flex items-center justify-center shadow-lg"
+            initial={{ opacity: 0.82 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
+            className="flex h-8 w-8 items-center justify-center rounded-lg border border-[#ead7b5]/24 bg-[#15100a] shadow-lg shadow-black/30 md:h-10 md:w-10"
           >
-            <span className="text-white text-[8px] md:text-[10px] font-bold">MTA</span>
+            <span className="text-[8px] font-bold text-[#dec28b] md:text-[10px]">MTA</span>
           </motion.div>
           <div>
-            <h2 className="font-semibold text-white text-sm md:text-base">{t('chat.header')}</h2>
-            <p className="text-[10px] md:text-xs text-gray-400">{t('chat.subheader')}</p>
+            <h2 className="text-sm font-semibold text-[#f4ead8] md:text-base">{t('chat.header')}</h2>
+            <p className="text-[10px] text-[#b7a88f] md:text-xs">{t('chat.subheader')}</p>
           </div>
         </div>
       </div>
@@ -1066,61 +1072,64 @@ export function AIChat() {
       {/* Messages Area - Responsive padding */}
       <div
         ref={messagesContainerRef}
-        className="flex-1 min-h-0 overflow-y-auto px-4 py-4 space-y-4 md:px-6 md:py-6 md:space-y-6"
+        className="luxury-scrollbar min-h-0 flex-1 overflow-y-auto px-4 py-4 md:px-6 md:py-6"
         style={{ paddingBottom: "max(1rem, env(safe-area-inset-bottom))" }}
       >
-        {messages.map((message, index) => (
-          <ChatMessage
-            key={index}
-            type={message.type}
-            content={message.content}
-            card={message.card}
-          />
-        ))}
-        {sendingMessage ? (
-          <ChatMessage
-            type="ai"
-            content="Estoy buscando opciones para ti..."
-          />
-        ) : null}
+        <div className="mx-auto flex w-full max-w-5xl flex-col gap-4 md:gap-6">
+          {messages.map((message, index) => (
+            <ChatMessage
+              key={index}
+              type={message.type}
+              content={message.content}
+              card={message.card}
+            />
+          ))}
+          {sendingMessage ? (
+            <ChatMessage
+              type="ai"
+              content="Estoy buscando opciones para ti..."
+            />
+          ) : null}
+        </div>
       </div>
 
       {/* Input Area - Adjusted for mobile keyboards */}
       <div
-        className="flex-shrink-0 border-t border-white/10 bg-slate-900/40 px-4 py-3 backdrop-blur-xl md:px-6 md:py-4"
+        className="flex-shrink-0 border-t border-[#ead7b5]/10 bg-[#090705]/72 px-4 py-3 backdrop-blur-xl md:px-6 md:py-4"
         style={{ paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))" }}
       >
-        {/* Suggestions - Horizontal scroll on mobile */}
-        <AnimatePresence>
-          {messages.length <= 1 && (
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: 10 }}
-              className="mb-3 md:mb-4 flex overflow-x-auto no-scrollbar pb-1 gap-2 mask-linear-right"
-            >
-              <div className="flex gap-2 min-w-max pr-4">
-                {suggestions.map((suggestion, index) => (
-                  <motion.button
-                    key={suggestion}
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    transition={{ delay: index * 0.05 }}
-                    onClick={() => handleSuggestionClick(suggestion)}
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
-                    className="px-3 md:px-4 py-1.5 md:py-2 bg-white/5 hover:bg-white/10 border border-white/10 rounded-full text-[11px] md:text-sm font-medium text-white/90 transition-all whitespace-nowrap"
-                  >
-                    {suggestion}
-                  </motion.button>
-                ))}
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
+        <div className="mx-auto w-full max-w-5xl">
+          {/* Suggestions - Horizontal scroll on mobile */}
+          <AnimatePresence>
+            {messages.length <= 1 && (
+              <motion.div
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: 10 }}
+                className="mask-linear-right mb-3 flex gap-2 overflow-x-auto pb-1 md:mb-4"
+              >
+                <div className="flex min-w-max gap-2 pr-4">
+                  {suggestions.map((suggestion, index) => (
+                    <motion.button
+                      key={suggestion}
+                      initial={{ opacity: 0, scale: 0.9 }}
+                      animate={{ opacity: 1, scale: 1 }}
+                      transition={{ delay: index * 0.05 }}
+                      onClick={() => handleSuggestionClick(suggestion)}
+                      whileHover={{ scale: 1.05 }}
+                      whileTap={{ scale: 0.95 }}
+                      className="whitespace-nowrap rounded-lg border border-[#ead7b5]/14 bg-[#f4ead8]/6 px-3 py-1.5 text-[11px] font-medium text-[#e6d8c1] transition-all hover:bg-[#f4ead8]/10 md:px-4 md:py-2 md:text-sm"
+                    >
+                      {suggestion}
+                    </motion.button>
+                  ))}
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
 
-        {/* Input - More compact on mobile */}
-        <div className="relative">
+          {/* Input - More compact on mobile */}
+          <div className="relative">
           <input
             ref={inputRef}
             type="text"
@@ -1136,32 +1145,33 @@ export function AIChat() {
             placeholder={t('chat.inputPlaceholder')}
             autoComplete="off"
             enterKeyHint="send"
-            className="w-full pl-4 pr-24 md:pr-28 py-3.5 md:py-4 bg-white/5 border border-white/10 rounded-xl md:rounded-2xl text-white text-sm md:text-base placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-transparent transition-all"
+            className="luxury-input w-full rounded-lg py-3.5 pl-4 pr-24 text-sm md:py-4 md:pr-28 md:text-base"
           />
 
           <div className="absolute right-1.5 top-1/2 -translate-y-1/2 flex items-center gap-1 md:gap-2">
             <motion.button
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
-              className="p-1.5 md:p-2 hover:bg-white/10 rounded-lg transition-colors"
+              className="rounded-lg p-1.5 transition-colors hover:bg-[#f4ead8]/8 md:p-2"
               aria-label="Voz"
             >
-              <Mic className="w-4 h-4 md:w-5 md:h-5 text-gray-500" />
+              <Mic className="h-4 w-4 text-[#8f8069] md:h-5 md:w-5" />
             </motion.button>
 
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              onClick={handleSend}
+              onClick={() => handleSend()}
               disabled={!input.trim() || sendingMessage}
-              className="p-2.5 md:p-3 bg-gradient-to-r from-blue-500 via-cyan-500 to-indigo-500 rounded-lg md:rounded-xl disabled:opacity-50 disabled:cursor-not-allowed transition-all shadow-lg shadow-blue-500/20"
+              className="luxury-primary-button rounded-lg p-2.5 transition-all disabled:cursor-not-allowed disabled:opacity-50 md:p-3"
               aria-label="Enviar"
             >
-              <Send className="w-4 h-4 md:w-5 md:h-5 text-white" />
+              <Send className="h-4 w-4 text-[#100d09] md:h-5 md:w-5" />
             </motion.button>
           </div>
         </div>
       </div>
+    </div>
     </div>
   );
 }
